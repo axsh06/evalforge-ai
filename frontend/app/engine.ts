@@ -24,7 +24,13 @@ export type Row = {
   seq?: number;
   schema?: any;
 };
-export type Run = { name: string; model: string; rows: Row[]; id?: string };
+export type Run = {
+  key?: string;
+  name: string;
+  model: string;
+  rows: Row[];
+  id?: string;
+};
 export const pct = (x: number) =>
   Number.isFinite(x) ? (x * 100).toFixed(1) + "%" : "—";
 export function avg(values: number[]) {

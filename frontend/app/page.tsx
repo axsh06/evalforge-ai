@@ -361,7 +361,10 @@ export default function Page() {
       }
   }, [data, runs, reviews]);
   function save(items: Run[]) {
-    H((prev) => [...prev, ...items]);
+    H((prev) => [
+      ...prev,
+      ...items.map((x) => ({ ...x, key: crypto.randomUUID() })),
+    ]);
     select(runs.length);
     go("experiments");
   }
@@ -522,8 +525,21 @@ export default function Page() {
       ))}
     </select>
   );
+  const [blind, Blind] = useState(false);
+  const [swap, Swap] = useState(false);
+  const [revealed, Reveal] = useState(false);
+  const [trial, Trial] = useState(0);
+  const left = data?.runs[0].rows[trial],
+    right = data?.runs[1].rows[trial];
+  const sides = swap ? [right, left] : [left, right];
+  const trialKey = "blind:" + left?.id;
+  function nextTrial() {
+    Swap(Math.random() < 0.5);
+    Reveal(false);
+    Trial((trial + 1) % 48);
+  }
   const reviewKey = (r: Row) =>
-    run.id ? run.id + ":" + r.seq : idx + ":" + r.id;
+    run.id ? run.id + ":" + r.seq : (run.key || run.name) + ":" + r.id;
   async function vote(r: Row, decision: string) {
     if (run.id)
       await api("/api/v1/runs/" + run.id + "/review", { seq: r.seq, decision });
@@ -860,7 +876,10 @@ export default function Page() {
               </small>
             </div>
             <div className="spacer" />
-            {["dashboard", "experiments", "review", "compare"].includes(page) &&
+            {!(blind && page === "review") &&
+              ["dashboard", "experiments", "review", "compare"].includes(
+                page,
+              ) &&
               pick(idx, select)}
             {page !== "new" && (
               <button className="primary" onClick={() => go("new")}>
@@ -1304,6 +1323,73 @@ export default function Page() {
             </div>
           )}
           {page === "review" && (
+            <div className="line">
+              <button
+                onClick={() => {
+                  Blind(!blind);
+                  Swap(Math.random() < 0.5);
+                  Reveal(false);
+                }}
+              >
+                {blind ? "Single review" : "Blind A/B · 48"}
+              </button>
+              <small>
+                {tr(
+                  "Qwen judge agreed after swapping answers in 3 of 4 trials",
+                  "После перестановки ответов судья сохранил выбор в 3 случаях из 4",
+                  "4 жұптың 3-інде нәтиже өзгермеді",
+                )}
+              </small>
+            </div>
+          )}
+          {page === "review" && blind && (
+            <div className="panel form">
+              <small>{trial + 1} / 48</small>
+              <h3>{left.input}</h3>
+              <details>
+                <summary>Reference</summary>
+                {left.expected}
+              </details>
+              <div className="forms">
+                {sides.map((x, i) => (
+                  <div className="panel form" key={i}>
+                    <strong>{revealed ? x.model : i ? "B" : "A"}</strong>
+                    <pre>{x.output}</pre>
+                    <button
+                      disabled={revealed}
+                      onClick={() => {
+                        setReviews({ ...reviews, [trialKey]: x.model });
+                        Reveal(true);
+                      }}
+                    >
+                      {i ? "B" : "A"} ✓
+                    </button>
+                  </div>
+                ))}
+              </div>
+              <div className="line">
+                <button
+                  disabled={revealed}
+                  onClick={() => {
+                    setReviews({ ...reviews, [trialKey]: "tie" });
+                    Reveal(true);
+                  }}
+                >
+                  Tie
+                </button>
+                <button onClick={nextTrial}>Next →</button>
+                {revealed && <small>{reviews[trialKey]}</small>}
+                <button
+                  onClick={() =>
+                    download("reviews.json", JSON.stringify(reviews, null, 2))
+                  }
+                >
+                  Export reviews
+                </button>
+              </div>
+            </div>
+          )}
+          {page === "review" && !blind && (
             <div className="panel form">
               <small>
                 {pos + 1} / {rows.length}
@@ -1502,6 +1588,19 @@ export default function Page() {
             <pre>{row.expected}</pre>
             <small>Output</small>
             <pre>{row.error || row.output}</pre>
+            {row.judge && (
+              <div className="form panel">
+                <h3>Judge · {row.judge.score}/5</h3>
+                {row.judge.feedback}
+                <small>
+                  {tr(
+                    "AI feedback can be wrong. Verify the reference.",
+                    "Оценка модели может быть ошибочной. Проверьте эталон.",
+                    "Бағаны тексеріңіз.",
+                  )}
+                </small>
+              </div>
+            )}
             <pre>
               {JSON.stringify(
                 {

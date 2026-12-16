@@ -1,0 +1,4 @@
+quality_gates:
+  accuracy: {minimum: 0.70}
+  p95: {maximum: 500}
+  errorRate: {maximum: 0}

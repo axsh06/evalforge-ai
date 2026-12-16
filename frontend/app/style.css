@@ -756,3 +756,21 @@ pre {
     width: 100%;
   }
 }
+.heat {
+  max-height: 345px;
+}
+.heat button {
+  padding-block: 6px;
+}
+@media (max-width: 740px) {
+  .wrap > .line select {
+    min-width: 0;
+  }
+  .title .primary {
+    white-space: normal;
+    max-width: 48%;
+  }
+  .chart > small {
+    flex-wrap: wrap;
+  }
+}

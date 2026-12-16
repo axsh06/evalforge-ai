@@ -1,0 +1,6 @@
+name: Qwen comparison
+dataset: datasets/smoke.json
+models: ["qwen2.5:0.5b","qwen2.5:3b"]
+max_calls: 100
+limit: 64
+temperature: 0

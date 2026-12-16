@@ -1,0 +1,182 @@
+[
+  {
+    "input": "Compute 84 + 9. % denotes the remainder.",
+    "id": "Arithmetic-0101",
+    "model": "qwen2.5:0.5b",
+    "expected": "93",
+    "output": "95",
+    "passed": false,
+    "similarity": 0.8986353418939789,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct answer should be 93 as 84 + 9 % 9 = 84 + 0 = 84. The output of 95 is incorrect.",
+      "model": "qwen2.5:3b",
+      "tokens": 141
+    }
+  },
+  {
+    "input": "Room 1 closes at 8:00. Room 2 closes at 21:30. When does room 1 close? Use H:MM.",
+    "id": "RAG-0109",
+    "model": "qwen2.5:3b",
+    "expected": "8:00",
+    "output": "8:00:00",
+    "passed": false,
+    "similarity": 0.9697454620735236,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct format should be H:MM without seconds.",
+      "model": "qwen2.5:3b",
+      "tokens": 142
+    }
+  },
+  {
+    "input": "What does Python print? print((2 ** 2) % 9)",
+    "id": "Python-0103",
+    "model": "qwen2.5:3b",
+    "expected": "4",
+    "output": "8",
+    "passed": false,
+    "similarity": 0.8891444432583808,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct output is 4, as 2 to the power of 2 is 4, and 4 modulo 9 is 4.",
+      "model": "qwen2.5:3b",
+      "tokens": 133
+    }
+  },
+  {
+    "input": "What does Python print? print((2 ** 2) % 9)",
+    "id": "Python-0103",
+    "model": "qwen2.5:0.5b",
+    "expected": "4",
+    "output": "2",
+    "passed": false,
+    "similarity": 0.8848087068695472,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct output is 4, as 2 raised to the power of 2 is 4, and 4 modulo 9 is 4.",
+      "model": "qwen2.5:3b",
+      "tokens": 134
+    }
+  },
+  {
+    "input": "Classify as positive or negative: \"Order 1 was terrible.\"",
+    "id": "Classification-0106",
+    "model": "qwen2.5:0.5b",
+    "expected": "negative",
+    "output": "negative",
+    "passed": true,
+    "similarity": 1.0,
+    "judge": {
+      "score": 5,
+      "feedback": "The sentence classifies the input as negative, which is correct as the phrase 'terrible' indicates a negative sentiment.",
+      "model": "qwen2.5:3b",
+      "tokens": 126
+    }
+  },
+  {
+    "input": "What is the capital of Japan?",
+    "id": "Geography-0001",
+    "model": "qwen2.5:0.5b",
+    "expected": "Tokyo",
+    "output": "Tokyo",
+    "passed": true,
+    "similarity": 1.0000000000000002,
+    "judge": {
+      "score": 5,
+      "feedback": "The output correctly identifies Tokyo as the capital of Japan, matching the reference answer.",
+      "model": "qwen2.5:3b",
+      "tokens": 112
+    }
+  },
+  {
+    "input": "Room 1 closes at 8:00. Room 2 closes at 21:30. When does room 1 close? Use H:MM.",
+    "id": "RAG-0109",
+    "model": "qwen2.5:0.5b",
+    "expected": "8:00",
+    "output": "19:30",
+    "passed": false,
+    "similarity": 0.7829871568010122,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct answer should be 8:00, as stated in the input. The system provided 19:30 which is incorrect.",
+      "model": "qwen2.5:3b",
+      "tokens": 159
+    }
+  },
+  {
+    "input": "Classify as positive or negative: \"Order 1 was terrible.\"",
+    "id": "Classification-0106",
+    "model": "qwen2.5:3b",
+    "expected": "negative",
+    "output": "Negative",
+    "passed": true,
+    "similarity": 0.9560147398432531,
+    "judge": {
+      "score": 5,
+      "feedback": "The sentence classifies the input as negative, which is correct as the phrase 'terrible' indicates a negative sentiment.",
+      "model": "qwen2.5:3b",
+      "tokens": 126
+    }
+  },
+  {
+    "input": "Себетте 11 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "id": "Kazakh-0108",
+    "model": "qwen2.5:3b",
+    "expected": "20",
+    "output": "20",
+    "passed": true,
+    "similarity": 1.0,
+    "judge": {
+      "score": 0,
+      "feedback": "The correct answer should be 10, as 9 was added to the initial 11 apples, resulting in a total of 20 apples.",
+      "model": "qwen2.5:3b",
+      "tokens": 168
+    }
+  },
+  {
+    "input": "What is the capital of Japan?",
+    "id": "Geography-0001",
+    "model": "qwen2.5:3b",
+    "expected": "Tokyo",
+    "output": "Tokyo",
+    "passed": true,
+    "similarity": 1.0000000000000002,
+    "judge": {
+      "score": 5,
+      "feedback": "The output correctly identifies Tokyo as the capital of Japan, matching the reference answer.",
+      "model": "qwen2.5:3b",
+      "tokens": 112
+    }
+  },
+  {
+    "input": "Compute 84 + 9. % denotes the remainder.",
+    "id": "Arithmetic-0101",
+    "model": "qwen2.5:3b",
+    "expected": "93",
+    "output": "93",
+    "passed": true,
+    "similarity": 1.0,
+    "judge": {
+      "score": 5,
+      "feedback": "The correct answer is 93 as 84 + 9 = 93. The '%' symbol was not used in the input, implying no remainder calculation was intended.",
+      "model": "qwen2.5:3b",
+      "tokens": 138
+    }
+  },
+  {
+    "input": "Себетте 11 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "id": "Kazakh-0108",
+    "model": "qwen2.5:0.5b",
+    "expected": "20",
+    "output": "9 Алма.",
+    "passed": false,
+    "similarity": 0.32721813237467556,
+    "judge": {
+      "score": 0,
+      "feedback": "The answer provided does not match the question asked. The correct response should be '19' as 9 was added to the initial 11.",
+      "model": "qwen2.5:3b",
+      "tokens": 169
+    }
+  }
+]

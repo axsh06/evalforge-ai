@@ -75,6 +75,10 @@ def trace(calls, steps, status, limits):
     )
 
 
+def reject_constant(value):
+    raise ValueError(value)
+
+
 def score(case):
     sensitive = case.get("case_sensitive", False)
     answer = norm(case["output"], sensitive)
@@ -109,7 +113,7 @@ def score(case):
     )
     if "schema" in case:
         try:
-            obj = json.loads(case["output"], parse_constant=lambda _: None)
+            obj = json.loads(case["output"], parse_constant=reject_constant)
             best.update(
                 validJSON=True,
                 schemaMatch=Draft202012Validator(case["schema"]).is_valid(obj),

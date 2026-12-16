@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Arithmetic-0101",
+    "votes": [
+      "qwen2.5:3b",
+      "qwen2.5:0.5b"
+    ],
+    "consistent": false
+  },
+  {
+    "id": "JSON-0105",
+    "votes": [
+      "qwen2.5:3b",
+      "qwen2.5:3b"
+    ],
+    "consistent": true
+  },
+  {
+    "id": "JSON-0116",
+    "votes": [
+      "qwen2.5:3b",
+      "qwen2.5:3b"
+    ],
+    "consistent": true
+  },
+  {
+    "id": "JSON-0127",
+    "votes": [
+      "qwen2.5:3b",
+      "qwen2.5:3b"
+    ],
+    "consistent": true
+  }
+]
