@@ -1,0 +1,40 @@
+{
+  "topic": "Solar energy",
+  "ms": 11273,
+  "events": [
+    "plan",
+    "search",
+    "check",
+    "write",
+    "review"
+  ],
+  "tools": [
+    {
+      "ok": true,
+      "tool": "crossref",
+      "found": 8,
+      "query": "solar energy"
+    },
+    {
+      "ok": true,
+      "tool": "en",
+      "found": 5,
+      "query": "solar energy"
+    },
+    {
+      "ok": true,
+      "tool": "en",
+      "found": 5,
+      "query": "Solar energy"
+    }
+  ],
+  "sources": 5,
+  "citations": 5,
+  "tokens": 1004,
+  "completed": 1,
+  "calls": 3,
+  "steps": 5,
+  "toolSuccess": 1.0,
+  "budgetOK": true,
+  "providers": 2
+}

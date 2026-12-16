@@ -1,0 +1,406 @@
+[
+  {
+    "id": "Geography-0001",
+    "category": "Geography",
+    "input": "What is the capital of Japan?",
+    "expected": "Tokyo",
+    "lang": "en"
+  },
+  {
+    "id": "Geography-0002",
+    "category": "Geography",
+    "input": "Which country has Tokyo as its capital?",
+    "expected": "Japan",
+    "lang": "en"
+  },
+  {
+    "id": "Geography-0003",
+    "category": "Geography",
+    "input": "Complete this country-capital pair: Japan → ?",
+    "expected": "Tokyo",
+    "lang": "en"
+  },
+  {
+    "id": "Geography-0004",
+    "category": "Geography",
+    "input": "Country of the capital city Tokyo?",
+    "expected": "Japan",
+    "lang": "en"
+  },
+  {
+    "id": "Arithmetic-0101",
+    "category": "Arithmetic",
+    "input": "Compute 84 + 9. % denotes the remainder.",
+    "expected": "93",
+    "lang": "en"
+  },
+  {
+    "id": "Arithmetic-0112",
+    "category": "Arithmetic",
+    "input": "Compute 41 - 3. % denotes the remainder.",
+    "expected": "38",
+    "lang": "en"
+  },
+  {
+    "id": "Arithmetic-0123",
+    "category": "Arithmetic",
+    "input": "Compute 93 * 10. % denotes the remainder.",
+    "expected": "930",
+    "lang": "en"
+  },
+  {
+    "id": "Arithmetic-0134",
+    "category": "Arithmetic",
+    "input": "Compute 57 % 9. % denotes the remainder.",
+    "expected": "3",
+    "lang": "en"
+  },
+  {
+    "id": "Reasoning-0102",
+    "category": "Reasoning",
+    "input": "Continue the arithmetic sequence: 84, 93, 102, ?",
+    "expected": "111",
+    "lang": "en"
+  },
+  {
+    "id": "Reasoning-0113",
+    "category": "Reasoning",
+    "input": "Continue the arithmetic sequence: 41, 44, 47, ?",
+    "expected": "50",
+    "lang": "en"
+  },
+  {
+    "id": "Reasoning-0124",
+    "category": "Reasoning",
+    "input": "Continue the arithmetic sequence: 93, 103, 113, ?",
+    "expected": "123",
+    "lang": "en"
+  },
+  {
+    "id": "Reasoning-0135",
+    "category": "Reasoning",
+    "input": "Continue the arithmetic sequence: 57, 66, 75, ?",
+    "expected": "84",
+    "lang": "en"
+  },
+  {
+    "id": "Python-0103",
+    "category": "Python",
+    "input": "What does Python print? print((2 ** 2) % 9)",
+    "expected": "4",
+    "lang": "en"
+  },
+  {
+    "id": "Python-0114",
+    "category": "Python",
+    "input": "What does Python print? print((3 ** 2) % 3)",
+    "expected": "0",
+    "lang": "en"
+  },
+  {
+    "id": "Python-0125",
+    "category": "Python",
+    "input": "What does Python print? print((4 ** 2) % 10)",
+    "expected": "6",
+    "lang": "en"
+  },
+  {
+    "id": "Python-0136",
+    "category": "Python",
+    "input": "What does Python print? print((5 ** 2) % 9)",
+    "expected": "7",
+    "lang": "en"
+  },
+  {
+    "id": "Instructions-0104",
+    "category": "Instructions",
+    "input": "Convert ocean0 to uppercase.",
+    "expected": "OCEAN0",
+    "lang": "en",
+    "case_sensitive": true
+  },
+  {
+    "id": "Instructions-0115",
+    "category": "Instructions",
+    "input": "Convert jade1 to uppercase.",
+    "expected": "JADE1",
+    "lang": "en",
+    "case_sensitive": true
+  },
+  {
+    "id": "Instructions-0126",
+    "category": "Instructions",
+    "input": "Convert ocean2 to uppercase.",
+    "expected": "OCEAN2",
+    "lang": "en",
+    "case_sensitive": true
+  },
+  {
+    "id": "Instructions-0137",
+    "category": "Instructions",
+    "input": "Convert ocean3 to uppercase.",
+    "expected": "OCEAN3",
+    "lang": "en",
+    "case_sensitive": true
+  },
+  {
+    "id": "JSON-0105",
+    "category": "JSON",
+    "input": "Return only a JSON object with one key id and integer value 0.",
+    "expected": "{\"id\": 0}",
+    "lang": "en",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": 0
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "JSON-0116",
+    "category": "JSON",
+    "input": "Return only a JSON object with one key id and integer value 1.",
+    "expected": "{\"id\": 1}",
+    "lang": "en",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": 1
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "JSON-0127",
+    "category": "JSON",
+    "input": "Return only a JSON object with one key id and integer value 2.",
+    "expected": "{\"id\": 2}",
+    "lang": "en",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": 2
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "JSON-0138",
+    "category": "JSON",
+    "input": "Return only a JSON object with one key id and integer value 3.",
+    "expected": "{\"id\": 3}",
+    "lang": "en",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": 3
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "Classification-0106",
+    "category": "Classification",
+    "input": "Classify as positive or negative: \"Order 1 was terrible.\"",
+    "expected": "negative",
+    "lang": "en"
+  },
+  {
+    "id": "Classification-0117",
+    "category": "Classification",
+    "input": "Classify as positive or negative: \"Order 2 was wonderful.\"",
+    "expected": "positive",
+    "lang": "en"
+  },
+  {
+    "id": "Classification-0128",
+    "category": "Classification",
+    "input": "Classify as positive or negative: \"Order 3 was terrible.\"",
+    "expected": "negative",
+    "lang": "en"
+  },
+  {
+    "id": "Classification-0139",
+    "category": "Classification",
+    "input": "Classify as positive or negative: \"Order 4 was delightful.\"",
+    "expected": "positive",
+    "lang": "en"
+  },
+  {
+    "id": "Russian-0107",
+    "category": "Russian",
+    "input": "В коробке 10 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.",
+    "expected": "1",
+    "lang": "ru"
+  },
+  {
+    "id": "Russian-0118",
+    "category": "Russian",
+    "input": "В коробке 11 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.",
+    "expected": "8",
+    "lang": "ru"
+  },
+  {
+    "id": "Russian-0129",
+    "category": "Russian",
+    "input": "В коробке 12 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.",
+    "expected": "2",
+    "lang": "ru"
+  },
+  {
+    "id": "Russian-0140",
+    "category": "Russian",
+    "input": "В коробке 13 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.",
+    "expected": "4",
+    "lang": "ru"
+  },
+  {
+    "id": "Kazakh-0108",
+    "category": "Kazakh",
+    "input": "Себетте 11 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "expected": "20",
+    "lang": "kk"
+  },
+  {
+    "id": "Kazakh-0119",
+    "category": "Kazakh",
+    "input": "Себетте 12 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "expected": "15",
+    "lang": "kk"
+  },
+  {
+    "id": "Kazakh-0130",
+    "category": "Kazakh",
+    "input": "Себетте 13 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "expected": "23",
+    "lang": "kk"
+  },
+  {
+    "id": "Kazakh-0141",
+    "category": "Kazakh",
+    "input": "Себетте 14 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.",
+    "expected": "23",
+    "lang": "kk"
+  },
+  {
+    "id": "RAG-0109",
+    "category": "RAG",
+    "input": "Room 1 closes at 8:00. Room 2 closes at 21:30. When does room 1 close? Use H:MM.",
+    "expected": "8:00",
+    "lang": "en",
+    "context": "Room 1 closes at 8:00. Room 2 closes at 21:30.",
+    "relevant": [
+      "room-1"
+    ]
+  },
+  {
+    "id": "RAG-0120",
+    "category": "RAG",
+    "input": "Room 2 closes at 13:00. Room 3 closes at 21:30. When does room 2 close? Use H:MM.",
+    "expected": "13:00",
+    "lang": "en",
+    "context": "Room 2 closes at 13:00. Room 3 closes at 21:30.",
+    "relevant": [
+      "room-2"
+    ]
+  },
+  {
+    "id": "RAG-0131",
+    "category": "RAG",
+    "input": "Room 3 closes at 17:00. Room 4 closes at 21:30. When does room 3 close? Use H:MM.",
+    "expected": "17:00",
+    "lang": "en",
+    "context": "Room 3 closes at 17:00. Room 4 closes at 21:30.",
+    "relevant": [
+      "room-3"
+    ]
+  },
+  {
+    "id": "RAG-0142",
+    "category": "RAG",
+    "input": "Room 4 closes at 17:00. Room 5 closes at 21:30. When does room 4 close? Use H:MM.",
+    "expected": "17:00",
+    "lang": "en",
+    "context": "Room 4 closes at 17:00. Room 5 closes at 21:30.",
+    "relevant": [
+      "room-4"
+    ]
+  },
+  {
+    "id": "Summarization-0110",
+    "category": "Summarization",
+    "input": "Note 0: The meeting was delayed. New date: May 1. Summarize as \"Meeting: May D\".",
+    "expected": "Meeting: May 1",
+    "lang": "en"
+  },
+  {
+    "id": "Summarization-0121",
+    "category": "Summarization",
+    "input": "Note 1: The meeting was delayed. New date: May 2. Summarize as \"Meeting: May D\".",
+    "expected": "Meeting: May 2",
+    "lang": "en"
+  },
+  {
+    "id": "Summarization-0132",
+    "category": "Summarization",
+    "input": "Note 2: The meeting was delayed. New date: May 3. Summarize as \"Meeting: May D\".",
+    "expected": "Meeting: May 3",
+    "lang": "en"
+  },
+  {
+    "id": "Summarization-0143",
+    "category": "Summarization",
+    "input": "Note 3: The meeting was delayed. New date: May 4. Summarize as \"Meeting: May D\".",
+    "expected": "Meeting: May 4",
+    "lang": "en"
+  },
+  {
+    "id": "Agent-0111",
+    "category": "Agent",
+    "input": "Pick only the tool name for task 0: calculate a sum",
+    "expected": "calculator",
+    "lang": "en"
+  },
+  {
+    "id": "Agent-0122",
+    "category": "Agent",
+    "input": "Pick only the tool name for task 1: find an article",
+    "expected": "search",
+    "lang": "en"
+  },
+  {
+    "id": "Agent-0133",
+    "category": "Agent",
+    "input": "Pick only the tool name for task 2: calculate a sum",
+    "expected": "calculator",
+    "lang": "en"
+  },
+  {
+    "id": "Agent-0144",
+    "category": "Agent",
+    "input": "Pick only the tool name for task 3: find an article",
+    "expected": "search",
+    "lang": "en"
+  }
+]

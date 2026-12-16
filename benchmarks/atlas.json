@@ -1,0 +1,88 @@
+[
+  {
+    "question": "When does the library open?",
+    "answer": "The library opens at 09:30.",
+    "expected": "09:30",
+    "matched": true,
+    "ms": 705,
+    "retrieved": [
+      0,
+      2,
+      4
+    ],
+    "target": 0,
+    "recallK": 1.0,
+    "precisionK": 0.3333333333333333,
+    "hitK": 1,
+    "mrrK": 1.0,
+    "ndcgK": 1.0
+  },
+  {
+    "question": "Сколько стоит обед?",
+    "answer": "Обед стоит 950 тенге.",
+    "expected": "950",
+    "matched": true,
+    "ms": 582,
+    "retrieved": [
+      1
+    ],
+    "target": 1,
+    "recallK": 1.0,
+    "precisionK": 0.3333333333333333,
+    "hitK": 1,
+    "mrrK": 1.0,
+    "ndcgK": 1.0
+  },
+  {
+    "question": "How often does the visitor bus run?",
+    "answer": "The visitor bus runs every 25 minutes.",
+    "expected": "25",
+    "matched": true,
+    "ms": 538,
+    "retrieved": [
+      2,
+      0
+    ],
+    "target": 2,
+    "recallK": 1.0,
+    "precisionK": 0.3333333333333333,
+    "hitK": 1,
+    "mrrK": 1.0,
+    "ndcgK": 1.0
+  },
+  {
+    "question": "Во сколько начинается тренировка?",
+    "answer": "Тренировка начинается в 17:45.",
+    "expected": "17:45",
+    "matched": true,
+    "ms": 662,
+    "retrieved": [
+      3,
+      0
+    ],
+    "target": 3,
+    "recallK": 1.0,
+    "precisionK": 0.3333333333333333,
+    "hitK": 1,
+    "mrrK": 1.0,
+    "ndcgK": 1.0
+  },
+  {
+    "question": "Кітаптар қанша күнге беріледі?",
+    "answer": "Кітаптар 14 күнге беріледі.",
+    "expected": "14",
+    "matched": true,
+    "ms": 979,
+    "retrieved": [
+      4,
+      2,
+      0
+    ],
+    "target": 4,
+    "recallK": 1.0,
+    "precisionK": 0.3333333333333333,
+    "hitK": 1,
+    "mrrK": 1.0,
+    "ndcgK": 1.0
+  }
+]
