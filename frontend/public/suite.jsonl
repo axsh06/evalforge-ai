@@ -1,0 +1,1100 @@
+{"id": "Geography-0001", "category": "Geography", "input": "What is the capital of Japan?", "expected": "Tokyo", "lang": "en"}
+{"id": "Geography-0002", "category": "Geography", "input": "Which country has Tokyo as its capital?", "expected": "Japan", "lang": "en"}
+{"id": "Geography-0003", "category": "Geography", "input": "Complete this country-capital pair: Japan → ?", "expected": "Tokyo", "lang": "en"}
+{"id": "Geography-0004", "category": "Geography", "input": "Country of the capital city Tokyo?", "expected": "Japan", "lang": "en"}
+{"id": "Geography-0005", "category": "Geography", "input": "What is the capital of France?", "expected": "Paris", "lang": "en"}
+{"id": "Geography-0006", "category": "Geography", "input": "Which country has Paris as its capital?", "expected": "France", "lang": "en"}
+{"id": "Geography-0007", "category": "Geography", "input": "Complete this country-capital pair: France → ?", "expected": "Paris", "lang": "en"}
+{"id": "Geography-0008", "category": "Geography", "input": "Country of the capital city Paris?", "expected": "France", "lang": "en"}
+{"id": "Geography-0009", "category": "Geography", "input": "What is the capital of Kazakhstan?", "expected": "Astana", "lang": "en"}
+{"id": "Geography-0010", "category": "Geography", "input": "Which country has Astana as its capital?", "expected": "Kazakhstan", "lang": "en"}
+{"id": "Geography-0011", "category": "Geography", "input": "Complete this country-capital pair: Kazakhstan → ?", "expected": "Astana", "lang": "en"}
+{"id": "Geography-0012", "category": "Geography", "input": "Country of the capital city Astana?", "expected": "Kazakhstan", "lang": "en"}
+{"id": "Geography-0013", "category": "Geography", "input": "What is the capital of Canada?", "expected": "Ottawa", "lang": "en"}
+{"id": "Geography-0014", "category": "Geography", "input": "Which country has Ottawa as its capital?", "expected": "Canada", "lang": "en"}
+{"id": "Geography-0015", "category": "Geography", "input": "Complete this country-capital pair: Canada → ?", "expected": "Ottawa", "lang": "en"}
+{"id": "Geography-0016", "category": "Geography", "input": "Country of the capital city Ottawa?", "expected": "Canada", "lang": "en"}
+{"id": "Geography-0017", "category": "Geography", "input": "What is the capital of Italy?", "expected": "Rome", "lang": "en"}
+{"id": "Geography-0018", "category": "Geography", "input": "Which country has Rome as its capital?", "expected": "Italy", "lang": "en"}
+{"id": "Geography-0019", "category": "Geography", "input": "Complete this country-capital pair: Italy → ?", "expected": "Rome", "lang": "en"}
+{"id": "Geography-0020", "category": "Geography", "input": "Country of the capital city Rome?", "expected": "Italy", "lang": "en"}
+{"id": "Geography-0021", "category": "Geography", "input": "What is the capital of Germany?", "expected": "Berlin", "lang": "en"}
+{"id": "Geography-0022", "category": "Geography", "input": "Which country has Berlin as its capital?", "expected": "Germany", "lang": "en"}
+{"id": "Geography-0023", "category": "Geography", "input": "Complete this country-capital pair: Germany → ?", "expected": "Berlin", "lang": "en"}
+{"id": "Geography-0024", "category": "Geography", "input": "Country of the capital city Berlin?", "expected": "Germany", "lang": "en"}
+{"id": "Geography-0025", "category": "Geography", "input": "What is the capital of Norway?", "expected": "Oslo", "lang": "en"}
+{"id": "Geography-0026", "category": "Geography", "input": "Which country has Oslo as its capital?", "expected": "Norway", "lang": "en"}
+{"id": "Geography-0027", "category": "Geography", "input": "Complete this country-capital pair: Norway → ?", "expected": "Oslo", "lang": "en"}
+{"id": "Geography-0028", "category": "Geography", "input": "Country of the capital city Oslo?", "expected": "Norway", "lang": "en"}
+{"id": "Geography-0029", "category": "Geography", "input": "What is the capital of Australia?", "expected": "Canberra", "lang": "en"}
+{"id": "Geography-0030", "category": "Geography", "input": "Which country has Canberra as its capital?", "expected": "Australia", "lang": "en"}
+{"id": "Geography-0031", "category": "Geography", "input": "Complete this country-capital pair: Australia → ?", "expected": "Canberra", "lang": "en"}
+{"id": "Geography-0032", "category": "Geography", "input": "Country of the capital city Canberra?", "expected": "Australia", "lang": "en"}
+{"id": "Geography-0033", "category": "Geography", "input": "What is the capital of South Korea?", "expected": "Seoul", "lang": "en"}
+{"id": "Geography-0034", "category": "Geography", "input": "Which country has Seoul as its capital?", "expected": "South Korea", "lang": "en"}
+{"id": "Geography-0035", "category": "Geography", "input": "Complete this country-capital pair: South Korea → ?", "expected": "Seoul", "lang": "en"}
+{"id": "Geography-0036", "category": "Geography", "input": "Country of the capital city Seoul?", "expected": "South Korea", "lang": "en"}
+{"id": "Geography-0037", "category": "Geography", "input": "What is the capital of China?", "expected": "Beijing", "lang": "en"}
+{"id": "Geography-0038", "category": "Geography", "input": "Which country has Beijing as its capital?", "expected": "China", "lang": "en"}
+{"id": "Geography-0039", "category": "Geography", "input": "Complete this country-capital pair: China → ?", "expected": "Beijing", "lang": "en"}
+{"id": "Geography-0040", "category": "Geography", "input": "Country of the capital city Beijing?", "expected": "China", "lang": "en"}
+{"id": "Geography-0041", "category": "Geography", "input": "What is the capital of Spain?", "expected": "Madrid", "lang": "en"}
+{"id": "Geography-0042", "category": "Geography", "input": "Which country has Madrid as its capital?", "expected": "Spain", "lang": "en"}
+{"id": "Geography-0043", "category": "Geography", "input": "Complete this country-capital pair: Spain → ?", "expected": "Madrid", "lang": "en"}
+{"id": "Geography-0044", "category": "Geography", "input": "Country of the capital city Madrid?", "expected": "Spain", "lang": "en"}
+{"id": "Geography-0045", "category": "Geography", "input": "What is the capital of Portugal?", "expected": "Lisbon", "lang": "en"}
+{"id": "Geography-0046", "category": "Geography", "input": "Which country has Lisbon as its capital?", "expected": "Portugal", "lang": "en"}
+{"id": "Geography-0047", "category": "Geography", "input": "Complete this country-capital pair: Portugal → ?", "expected": "Lisbon", "lang": "en"}
+{"id": "Geography-0048", "category": "Geography", "input": "Country of the capital city Lisbon?", "expected": "Portugal", "lang": "en"}
+{"id": "Geography-0049", "category": "Geography", "input": "What is the capital of Finland?", "expected": "Helsinki", "lang": "en"}
+{"id": "Geography-0050", "category": "Geography", "input": "Which country has Helsinki as its capital?", "expected": "Finland", "lang": "en"}
+{"id": "Geography-0051", "category": "Geography", "input": "Complete this country-capital pair: Finland → ?", "expected": "Helsinki", "lang": "en"}
+{"id": "Geography-0052", "category": "Geography", "input": "Country of the capital city Helsinki?", "expected": "Finland", "lang": "en"}
+{"id": "Geography-0053", "category": "Geography", "input": "What is the capital of Sweden?", "expected": "Stockholm", "lang": "en"}
+{"id": "Geography-0054", "category": "Geography", "input": "Which country has Stockholm as its capital?", "expected": "Sweden", "lang": "en"}
+{"id": "Geography-0055", "category": "Geography", "input": "Complete this country-capital pair: Sweden → ?", "expected": "Stockholm", "lang": "en"}
+{"id": "Geography-0056", "category": "Geography", "input": "Country of the capital city Stockholm?", "expected": "Sweden", "lang": "en"}
+{"id": "Geography-0057", "category": "Geography", "input": "What is the capital of Denmark?", "expected": "Copenhagen", "lang": "en"}
+{"id": "Geography-0058", "category": "Geography", "input": "Which country has Copenhagen as its capital?", "expected": "Denmark", "lang": "en"}
+{"id": "Geography-0059", "category": "Geography", "input": "Complete this country-capital pair: Denmark → ?", "expected": "Copenhagen", "lang": "en"}
+{"id": "Geography-0060", "category": "Geography", "input": "Country of the capital city Copenhagen?", "expected": "Denmark", "lang": "en"}
+{"id": "Geography-0061", "category": "Geography", "input": "What is the capital of Poland?", "expected": "Warsaw", "lang": "en"}
+{"id": "Geography-0062", "category": "Geography", "input": "Which country has Warsaw as its capital?", "expected": "Poland", "lang": "en"}
+{"id": "Geography-0063", "category": "Geography", "input": "Complete this country-capital pair: Poland → ?", "expected": "Warsaw", "lang": "en"}
+{"id": "Geography-0064", "category": "Geography", "input": "Country of the capital city Warsaw?", "expected": "Poland", "lang": "en"}
+{"id": "Geography-0065", "category": "Geography", "input": "What is the capital of Egypt?", "expected": "Cairo", "lang": "en"}
+{"id": "Geography-0066", "category": "Geography", "input": "Which country has Cairo as its capital?", "expected": "Egypt", "lang": "en"}
+{"id": "Geography-0067", "category": "Geography", "input": "Complete this country-capital pair: Egypt → ?", "expected": "Cairo", "lang": "en"}
+{"id": "Geography-0068", "category": "Geography", "input": "Country of the capital city Cairo?", "expected": "Egypt", "lang": "en"}
+{"id": "Geography-0069", "category": "Geography", "input": "What is the capital of India?", "expected": "New Delhi", "lang": "en"}
+{"id": "Geography-0070", "category": "Geography", "input": "Which country has New Delhi as its capital?", "expected": "India", "lang": "en"}
+{"id": "Geography-0071", "category": "Geography", "input": "Complete this country-capital pair: India → ?", "expected": "New Delhi", "lang": "en"}
+{"id": "Geography-0072", "category": "Geography", "input": "Country of the capital city New Delhi?", "expected": "India", "lang": "en"}
+{"id": "Geography-0073", "category": "Geography", "input": "What is the capital of Brazil?", "expected": "Brasilia", "lang": "en"}
+{"id": "Geography-0074", "category": "Geography", "input": "Which country has Brasilia as its capital?", "expected": "Brazil", "lang": "en"}
+{"id": "Geography-0075", "category": "Geography", "input": "Complete this country-capital pair: Brazil → ?", "expected": "Brasilia", "lang": "en"}
+{"id": "Geography-0076", "category": "Geography", "input": "Country of the capital city Brasilia?", "expected": "Brazil", "lang": "en"}
+{"id": "Geography-0077", "category": "Geography", "input": "What is the capital of Argentina?", "expected": "Buenos Aires", "lang": "en"}
+{"id": "Geography-0078", "category": "Geography", "input": "Which country has Buenos Aires as its capital?", "expected": "Argentina", "lang": "en"}
+{"id": "Geography-0079", "category": "Geography", "input": "Complete this country-capital pair: Argentina → ?", "expected": "Buenos Aires", "lang": "en"}
+{"id": "Geography-0080", "category": "Geography", "input": "Country of the capital city Buenos Aires?", "expected": "Argentina", "lang": "en"}
+{"id": "Geography-0081", "category": "Geography", "input": "What is the capital of Greece?", "expected": "Athens", "lang": "en"}
+{"id": "Geography-0082", "category": "Geography", "input": "Which country has Athens as its capital?", "expected": "Greece", "lang": "en"}
+{"id": "Geography-0083", "category": "Geography", "input": "Complete this country-capital pair: Greece → ?", "expected": "Athens", "lang": "en"}
+{"id": "Geography-0084", "category": "Geography", "input": "Country of the capital city Athens?", "expected": "Greece", "lang": "en"}
+{"id": "Geography-0085", "category": "Geography", "input": "What is the capital of Austria?", "expected": "Vienna", "lang": "en"}
+{"id": "Geography-0086", "category": "Geography", "input": "Which country has Vienna as its capital?", "expected": "Austria", "lang": "en"}
+{"id": "Geography-0087", "category": "Geography", "input": "Complete this country-capital pair: Austria → ?", "expected": "Vienna", "lang": "en"}
+{"id": "Geography-0088", "category": "Geography", "input": "Country of the capital city Vienna?", "expected": "Austria", "lang": "en"}
+{"id": "Geography-0089", "category": "Geography", "input": "What is the capital of Ireland?", "expected": "Dublin", "lang": "en"}
+{"id": "Geography-0090", "category": "Geography", "input": "Which country has Dublin as its capital?", "expected": "Ireland", "lang": "en"}
+{"id": "Geography-0091", "category": "Geography", "input": "Complete this country-capital pair: Ireland → ?", "expected": "Dublin", "lang": "en"}
+{"id": "Geography-0092", "category": "Geography", "input": "Country of the capital city Dublin?", "expected": "Ireland", "lang": "en"}
+{"id": "Geography-0093", "category": "Geography", "input": "What is the capital of Mexico?", "expected": "Mexico City", "lang": "en"}
+{"id": "Geography-0094", "category": "Geography", "input": "Which country has Mexico City as its capital?", "expected": "Mexico", "lang": "en"}
+{"id": "Geography-0095", "category": "Geography", "input": "Complete this country-capital pair: Mexico → ?", "expected": "Mexico City", "lang": "en"}
+{"id": "Geography-0096", "category": "Geography", "input": "Country of the capital city Mexico City?", "expected": "Mexico", "lang": "en"}
+{"id": "Geography-0097", "category": "Geography", "input": "What is the capital of Thailand?", "expected": "Bangkok", "lang": "en"}
+{"id": "Geography-0098", "category": "Geography", "input": "Which country has Bangkok as its capital?", "expected": "Thailand", "lang": "en"}
+{"id": "Geography-0099", "category": "Geography", "input": "Complete this country-capital pair: Thailand → ?", "expected": "Bangkok", "lang": "en"}
+{"id": "Geography-0100", "category": "Geography", "input": "Country of the capital city Bangkok?", "expected": "Thailand", "lang": "en"}
+{"id": "Arithmetic-0101", "category": "Arithmetic", "input": "Compute 84 + 9. % denotes the remainder.", "expected": "93", "lang": "en"}
+{"id": "Reasoning-0102", "category": "Reasoning", "input": "Continue the arithmetic sequence: 84, 93, 102, ?", "expected": "111", "lang": "en"}
+{"id": "Python-0103", "category": "Python", "input": "What does Python print? print((2 ** 2) % 9)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0104", "category": "Instructions", "input": "Convert ocean0 to uppercase.", "expected": "OCEAN0", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0105", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 0.", "expected": "{\"id\": 0}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 0}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0106", "category": "Classification", "input": "Classify as positive or negative: \"Order 1 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0107", "category": "Russian", "input": "В коробке 10 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "1", "lang": "ru"}
+{"id": "Kazakh-0108", "category": "Kazakh", "input": "Себетте 11 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "20", "lang": "kk"}
+{"id": "RAG-0109", "category": "RAG", "input": "Room 1 closes at 8:00. Room 2 closes at 21:30. When does room 1 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 1 closes at 8:00. Room 2 closes at 21:30.", "relevant": ["room-1"]}
+{"id": "Summarization-0110", "category": "Summarization", "input": "Note 0: The meeting was delayed. New date: May 1. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 1", "lang": "en"}
+{"id": "Agent-0111", "category": "Agent", "input": "Pick only the tool name for task 0: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0112", "category": "Arithmetic", "input": "Compute 41 - 3. % denotes the remainder.", "expected": "38", "lang": "en"}
+{"id": "Reasoning-0113", "category": "Reasoning", "input": "Continue the arithmetic sequence: 41, 44, 47, ?", "expected": "50", "lang": "en"}
+{"id": "Python-0114", "category": "Python", "input": "What does Python print? print((3 ** 2) % 3)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0115", "category": "Instructions", "input": "Convert jade1 to uppercase.", "expected": "JADE1", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0116", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 1.", "expected": "{\"id\": 1}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 1}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0117", "category": "Classification", "input": "Classify as positive or negative: \"Order 2 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0118", "category": "Russian", "input": "В коробке 11 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "8", "lang": "ru"}
+{"id": "Kazakh-0119", "category": "Kazakh", "input": "Себетте 12 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "15", "lang": "kk"}
+{"id": "RAG-0120", "category": "RAG", "input": "Room 2 closes at 13:00. Room 3 closes at 21:30. When does room 2 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 2 closes at 13:00. Room 3 closes at 21:30.", "relevant": ["room-2"]}
+{"id": "Summarization-0121", "category": "Summarization", "input": "Note 1: The meeting was delayed. New date: May 2. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 2", "lang": "en"}
+{"id": "Agent-0122", "category": "Agent", "input": "Pick only the tool name for task 1: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0123", "category": "Arithmetic", "input": "Compute 93 * 10. % denotes the remainder.", "expected": "930", "lang": "en"}
+{"id": "Reasoning-0124", "category": "Reasoning", "input": "Continue the arithmetic sequence: 93, 103, 113, ?", "expected": "123", "lang": "en"}
+{"id": "Python-0125", "category": "Python", "input": "What does Python print? print((4 ** 2) % 10)", "expected": "6", "lang": "en"}
+{"id": "Instructions-0126", "category": "Instructions", "input": "Convert ocean2 to uppercase.", "expected": "OCEAN2", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0127", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 2.", "expected": "{\"id\": 2}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 2}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0128", "category": "Classification", "input": "Classify as positive or negative: \"Order 3 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0129", "category": "Russian", "input": "В коробке 12 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "2", "lang": "ru"}
+{"id": "Kazakh-0130", "category": "Kazakh", "input": "Себетте 13 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "23", "lang": "kk"}
+{"id": "RAG-0131", "category": "RAG", "input": "Room 3 closes at 17:00. Room 4 closes at 21:30. When does room 3 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 3 closes at 17:00. Room 4 closes at 21:30.", "relevant": ["room-3"]}
+{"id": "Summarization-0132", "category": "Summarization", "input": "Note 2: The meeting was delayed. New date: May 3. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 3", "lang": "en"}
+{"id": "Agent-0133", "category": "Agent", "input": "Pick only the tool name for task 2: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0134", "category": "Arithmetic", "input": "Compute 57 % 9. % denotes the remainder.", "expected": "3", "lang": "en"}
+{"id": "Reasoning-0135", "category": "Reasoning", "input": "Continue the arithmetic sequence: 57, 66, 75, ?", "expected": "84", "lang": "en"}
+{"id": "Python-0136", "category": "Python", "input": "What does Python print? print((5 ** 2) % 9)", "expected": "7", "lang": "en"}
+{"id": "Instructions-0137", "category": "Instructions", "input": "Convert ocean3 to uppercase.", "expected": "OCEAN3", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0138", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 3.", "expected": "{\"id\": 3}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 3}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0139", "category": "Classification", "input": "Classify as positive or negative: \"Order 4 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0140", "category": "Russian", "input": "В коробке 13 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "4", "lang": "ru"}
+{"id": "Kazakh-0141", "category": "Kazakh", "input": "Себетте 14 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "23", "lang": "kk"}
+{"id": "RAG-0142", "category": "RAG", "input": "Room 4 closes at 17:00. Room 5 closes at 21:30. When does room 4 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 4 closes at 17:00. Room 5 closes at 21:30.", "relevant": ["room-4"]}
+{"id": "Summarization-0143", "category": "Summarization", "input": "Note 3: The meeting was delayed. New date: May 4. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 4", "lang": "en"}
+{"id": "Agent-0144", "category": "Agent", "input": "Pick only the tool name for task 3: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0145", "category": "Arithmetic", "input": "Compute 51 + 5. % denotes the remainder.", "expected": "56", "lang": "en"}
+{"id": "Reasoning-0146", "category": "Reasoning", "input": "Continue the arithmetic sequence: 51, 56, 61, ?", "expected": "66", "lang": "en"}
+{"id": "Python-0147", "category": "Python", "input": "What does Python print? print((6 ** 2) % 5)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0148", "category": "Instructions", "input": "Convert ocean4 to uppercase.", "expected": "OCEAN4", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0149", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 4.", "expected": "{\"id\": 4}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 4}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0150", "category": "Classification", "input": "Classify as positive or negative: \"Order 5 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0151", "category": "Russian", "input": "В коробке 14 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "9", "lang": "ru"}
+{"id": "Kazakh-0152", "category": "Kazakh", "input": "Себетте 15 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "20", "lang": "kk"}
+{"id": "RAG-0153", "category": "RAG", "input": "Room 5 closes at 11:00. Room 6 closes at 21:30. When does room 5 close? Use H:MM.", "expected": "11:00", "lang": "en", "context": "Room 5 closes at 11:00. Room 6 closes at 21:30.", "relevant": ["room-5"]}
+{"id": "Summarization-0154", "category": "Summarization", "input": "Note 4: The meeting was delayed. New date: May 5. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 5", "lang": "en"}
+{"id": "Agent-0155", "category": "Agent", "input": "Pick only the tool name for task 4: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0156", "category": "Arithmetic", "input": "Compute 47 - 3. % denotes the remainder.", "expected": "44", "lang": "en"}
+{"id": "Reasoning-0157", "category": "Reasoning", "input": "Continue the arithmetic sequence: 47, 50, 53, ?", "expected": "56", "lang": "en"}
+{"id": "Python-0158", "category": "Python", "input": "What does Python print? print((7 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0159", "category": "Instructions", "input": "Convert jade5 to uppercase.", "expected": "JADE5", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0160", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 5.", "expected": "{\"id\": 5}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 5}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0161", "category": "Classification", "input": "Classify as positive or negative: \"Order 6 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0162", "category": "Russian", "input": "В коробке 15 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "12", "lang": "ru"}
+{"id": "Kazakh-0163", "category": "Kazakh", "input": "Себетте 16 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "19", "lang": "kk"}
+{"id": "RAG-0164", "category": "RAG", "input": "Room 6 closes at 19:00. Room 7 closes at 21:30. When does room 6 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 6 closes at 19:00. Room 7 closes at 21:30.", "relevant": ["room-6"]}
+{"id": "Summarization-0165", "category": "Summarization", "input": "Note 5: The meeting was delayed. New date: May 6. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 6", "lang": "en"}
+{"id": "Agent-0166", "category": "Agent", "input": "Pick only the tool name for task 5: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0167", "category": "Arithmetic", "input": "Compute 65 * 2. % denotes the remainder.", "expected": "130", "lang": "en"}
+{"id": "Reasoning-0168", "category": "Reasoning", "input": "Continue the arithmetic sequence: 65, 67, 69, ?", "expected": "71", "lang": "en"}
+{"id": "Python-0169", "category": "Python", "input": "What does Python print? print((8 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0170", "category": "Instructions", "input": "Convert cloud6 to uppercase.", "expected": "CLOUD6", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0171", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 6.", "expected": "{\"id\": 6}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 6}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0172", "category": "Classification", "input": "Classify as positive or negative: \"Order 7 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0173", "category": "Russian", "input": "В коробке 16 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "14", "lang": "ru"}
+{"id": "Kazakh-0174", "category": "Kazakh", "input": "Себетте 17 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "19", "lang": "kk"}
+{"id": "RAG-0175", "category": "RAG", "input": "Room 7 closes at 13:00. Room 8 closes at 21:30. When does room 7 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 7 closes at 13:00. Room 8 closes at 21:30.", "relevant": ["room-7"]}
+{"id": "Summarization-0176", "category": "Summarization", "input": "Note 6: The meeting was delayed. New date: May 7. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 7", "lang": "en"}
+{"id": "Agent-0177", "category": "Agent", "input": "Pick only the tool name for task 6: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0178", "category": "Arithmetic", "input": "Compute 24 % 10. % denotes the remainder.", "expected": "4", "lang": "en"}
+{"id": "Reasoning-0179", "category": "Reasoning", "input": "Continue the arithmetic sequence: 24, 34, 44, ?", "expected": "54", "lang": "en"}
+{"id": "Python-0180", "category": "Python", "input": "What does Python print? print((9 ** 2) % 10)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0181", "category": "Instructions", "input": "Convert echo7 to uppercase.", "expected": "ECHO7", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0182", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 7.", "expected": "{\"id\": 7}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 7}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0183", "category": "Classification", "input": "Classify as positive or negative: \"Order 8 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0184", "category": "Russian", "input": "В коробке 17 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "7", "lang": "ru"}
+{"id": "Kazakh-0185", "category": "Kazakh", "input": "Себетте 18 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "28", "lang": "kk"}
+{"id": "RAG-0186", "category": "RAG", "input": "Room 8 closes at 8:00. Room 9 closes at 21:30. When does room 8 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 8 closes at 8:00. Room 9 closes at 21:30.", "relevant": ["room-8"]}
+{"id": "Summarization-0187", "category": "Summarization", "input": "Note 7: The meeting was delayed. New date: May 8. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 8", "lang": "en"}
+{"id": "Agent-0188", "category": "Agent", "input": "Pick only the tool name for task 7: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0189", "category": "Arithmetic", "input": "Compute 14 + 9. % denotes the remainder.", "expected": "23", "lang": "en"}
+{"id": "Reasoning-0190", "category": "Reasoning", "input": "Continue the arithmetic sequence: 14, 23, 32, ?", "expected": "41", "lang": "en"}
+{"id": "Python-0191", "category": "Python", "input": "What does Python print? print((10 ** 2) % 9)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0192", "category": "Instructions", "input": "Convert cloud8 to uppercase.", "expected": "CLOUD8", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0193", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 8.", "expected": "{\"id\": 8}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 8}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0194", "category": "Classification", "input": "Classify as positive or negative: \"Order 9 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0195", "category": "Russian", "input": "В коробке 18 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "9", "lang": "ru"}
+{"id": "Kazakh-0196", "category": "Kazakh", "input": "Себетте 19 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "28", "lang": "kk"}
+{"id": "RAG-0197", "category": "RAG", "input": "Room 9 closes at 10:00. Room 10 closes at 21:30. When does room 9 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 9 closes at 10:00. Room 10 closes at 21:30.", "relevant": ["room-9"]}
+{"id": "Summarization-0198", "category": "Summarization", "input": "Note 8: The meeting was delayed. New date: May 9. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 9", "lang": "en"}
+{"id": "Agent-0199", "category": "Agent", "input": "Pick only the tool name for task 8: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0200", "category": "Arithmetic", "input": "Compute 72 - 6. % denotes the remainder.", "expected": "66", "lang": "en"}
+{"id": "Reasoning-0201", "category": "Reasoning", "input": "Continue the arithmetic sequence: 72, 78, 84, ?", "expected": "90", "lang": "en"}
+{"id": "Python-0202", "category": "Python", "input": "What does Python print? print((11 ** 2) % 6)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0203", "category": "Instructions", "input": "Convert cloud9 to uppercase.", "expected": "CLOUD9", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0204", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 9.", "expected": "{\"id\": 9}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 9}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0205", "category": "Classification", "input": "Classify as positive or negative: \"Order 10 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0206", "category": "Russian", "input": "В коробке 19 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "13", "lang": "ru"}
+{"id": "Kazakh-0207", "category": "Kazakh", "input": "Себетте 20 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "26", "lang": "kk"}
+{"id": "RAG-0208", "category": "RAG", "input": "Room 10 closes at 8:00. Room 11 closes at 21:30. When does room 10 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 10 closes at 8:00. Room 11 closes at 21:30.", "relevant": ["room-10"]}
+{"id": "Summarization-0209", "category": "Summarization", "input": "Note 9: The meeting was delayed. New date: May 10. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 10", "lang": "en"}
+{"id": "Agent-0210", "category": "Agent", "input": "Pick only the tool name for task 9: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0211", "category": "Arithmetic", "input": "Compute 83 * 11. % denotes the remainder.", "expected": "913", "lang": "en"}
+{"id": "Reasoning-0212", "category": "Reasoning", "input": "Continue the arithmetic sequence: 83, 94, 105, ?", "expected": "116", "lang": "en"}
+{"id": "Python-0213", "category": "Python", "input": "What does Python print? print((12 ** 2) % 11)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0214", "category": "Instructions", "input": "Convert echo10 to uppercase.", "expected": "ECHO10", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0215", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 10.", "expected": "{\"id\": 10}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 10}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0216", "category": "Classification", "input": "Classify as positive or negative: \"Order 11 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0217", "category": "Russian", "input": "В коробке 20 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "9", "lang": "ru"}
+{"id": "Kazakh-0218", "category": "Kazakh", "input": "Себетте 21 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "32", "lang": "kk"}
+{"id": "RAG-0219", "category": "RAG", "input": "Room 11 closes at 19:00. Room 12 closes at 21:30. When does room 11 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 11 closes at 19:00. Room 12 closes at 21:30.", "relevant": ["room-11"]}
+{"id": "Summarization-0220", "category": "Summarization", "input": "Note 10: The meeting was delayed. New date: May 11. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 11", "lang": "en"}
+{"id": "Agent-0221", "category": "Agent", "input": "Pick only the tool name for task 10: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0222", "category": "Arithmetic", "input": "Compute 22 % 7. % denotes the remainder.", "expected": "1", "lang": "en"}
+{"id": "Reasoning-0223", "category": "Reasoning", "input": "Continue the arithmetic sequence: 22, 29, 36, ?", "expected": "43", "lang": "en"}
+{"id": "Python-0224", "category": "Python", "input": "What does Python print? print((13 ** 2) % 7)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0225", "category": "Instructions", "input": "Convert echo11 to uppercase.", "expected": "ECHO11", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0226", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 11.", "expected": "{\"id\": 11}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 11}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0227", "category": "Classification", "input": "Classify as positive or negative: \"Order 12 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0228", "category": "Russian", "input": "В коробке 21 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "14", "lang": "ru"}
+{"id": "Kazakh-0229", "category": "Kazakh", "input": "Себетте 22 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "29", "lang": "kk"}
+{"id": "RAG-0230", "category": "RAG", "input": "Room 12 closes at 18:00. Room 13 closes at 21:30. When does room 12 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 12 closes at 18:00. Room 13 closes at 21:30.", "relevant": ["room-12"]}
+{"id": "Summarization-0231", "category": "Summarization", "input": "Note 11: The meeting was delayed. New date: May 12. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 12", "lang": "en"}
+{"id": "Agent-0232", "category": "Agent", "input": "Pick only the tool name for task 11: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0233", "category": "Arithmetic", "input": "Compute 32 + 5. % denotes the remainder.", "expected": "37", "lang": "en"}
+{"id": "Reasoning-0234", "category": "Reasoning", "input": "Continue the arithmetic sequence: 32, 37, 42, ?", "expected": "47", "lang": "en"}
+{"id": "Python-0235", "category": "Python", "input": "What does Python print? print((14 ** 2) % 5)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0236", "category": "Instructions", "input": "Convert river12 to uppercase.", "expected": "RIVER12", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0237", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 12.", "expected": "{\"id\": 12}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 12}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0238", "category": "Classification", "input": "Classify as positive or negative: \"Order 13 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0239", "category": "Russian", "input": "В коробке 22 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "17", "lang": "ru"}
+{"id": "Kazakh-0240", "category": "Kazakh", "input": "Себетте 23 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "28", "lang": "kk"}
+{"id": "RAG-0241", "category": "RAG", "input": "Room 13 closes at 16:00. Room 14 closes at 21:30. When does room 13 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 13 closes at 16:00. Room 14 closes at 21:30.", "relevant": ["room-13"]}
+{"id": "Summarization-0242", "category": "Summarization", "input": "Note 12: The meeting was delayed. New date: May 13. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 13", "lang": "en"}
+{"id": "Agent-0243", "category": "Agent", "input": "Pick only the tool name for task 12: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0244", "category": "Arithmetic", "input": "Compute 89 - 6. % denotes the remainder.", "expected": "83", "lang": "en"}
+{"id": "Reasoning-0245", "category": "Reasoning", "input": "Continue the arithmetic sequence: 89, 95, 101, ?", "expected": "107", "lang": "en"}
+{"id": "Python-0246", "category": "Python", "input": "What does Python print? print((15 ** 2) % 6)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0247", "category": "Instructions", "input": "Convert river13 to uppercase.", "expected": "RIVER13", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0248", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 13.", "expected": "{\"id\": 13}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 13}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0249", "category": "Classification", "input": "Classify as positive or negative: \"Order 14 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0250", "category": "Russian", "input": "В коробке 23 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "17", "lang": "ru"}
+{"id": "Kazakh-0251", "category": "Kazakh", "input": "Себетте 24 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "30", "lang": "kk"}
+{"id": "RAG-0252", "category": "RAG", "input": "Room 14 closes at 13:00. Room 15 closes at 21:30. When does room 14 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 14 closes at 13:00. Room 15 closes at 21:30.", "relevant": ["room-14"]}
+{"id": "Summarization-0253", "category": "Summarization", "input": "Note 13: The meeting was delayed. New date: May 14. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 14", "lang": "en"}
+{"id": "Agent-0254", "category": "Agent", "input": "Pick only the tool name for task 13: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0255", "category": "Arithmetic", "input": "Compute 96 * 4. % denotes the remainder.", "expected": "384", "lang": "en"}
+{"id": "Reasoning-0256", "category": "Reasoning", "input": "Continue the arithmetic sequence: 96, 100, 104, ?", "expected": "108", "lang": "en"}
+{"id": "Python-0257", "category": "Python", "input": "What does Python print? print((16 ** 2) % 4)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0258", "category": "Instructions", "input": "Convert jade14 to uppercase.", "expected": "JADE14", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0259", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 14.", "expected": "{\"id\": 14}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 14}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0260", "category": "Classification", "input": "Classify as positive or negative: \"Order 15 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0261", "category": "Russian", "input": "В коробке 24 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "20", "lang": "ru"}
+{"id": "Kazakh-0262", "category": "Kazakh", "input": "Себетте 25 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "29", "lang": "kk"}
+{"id": "RAG-0263", "category": "RAG", "input": "Room 15 closes at 8:00. Room 16 closes at 21:30. When does room 15 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 15 closes at 8:00. Room 16 closes at 21:30.", "relevant": ["room-15"]}
+{"id": "Summarization-0264", "category": "Summarization", "input": "Note 14: The meeting was delayed. New date: May 15. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 15", "lang": "en"}
+{"id": "Agent-0265", "category": "Agent", "input": "Pick only the tool name for task 14: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0266", "category": "Arithmetic", "input": "Compute 30 % 5. % denotes the remainder.", "expected": "0", "lang": "en"}
+{"id": "Reasoning-0267", "category": "Reasoning", "input": "Continue the arithmetic sequence: 30, 35, 40, ?", "expected": "45", "lang": "en"}
+{"id": "Python-0268", "category": "Python", "input": "What does Python print? print((17 ** 2) % 5)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0269", "category": "Instructions", "input": "Convert river15 to uppercase.", "expected": "RIVER15", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0270", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 15.", "expected": "{\"id\": 15}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 15}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0271", "category": "Classification", "input": "Classify as positive or negative: \"Order 16 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0272", "category": "Russian", "input": "В коробке 25 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "20", "lang": "ru"}
+{"id": "Kazakh-0273", "category": "Kazakh", "input": "Себетте 26 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "31", "lang": "kk"}
+{"id": "RAG-0274", "category": "RAG", "input": "Room 16 closes at 14:00. Room 17 closes at 21:30. When does room 16 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 16 closes at 14:00. Room 17 closes at 21:30.", "relevant": ["room-16"]}
+{"id": "Summarization-0275", "category": "Summarization", "input": "Note 15: The meeting was delayed. New date: May 16. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 16", "lang": "en"}
+{"id": "Agent-0276", "category": "Agent", "input": "Pick only the tool name for task 15: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0277", "category": "Arithmetic", "input": "Compute 56 + 6. % denotes the remainder.", "expected": "62", "lang": "en"}
+{"id": "Reasoning-0278", "category": "Reasoning", "input": "Continue the arithmetic sequence: 56, 62, 68, ?", "expected": "74", "lang": "en"}
+{"id": "Python-0279", "category": "Python", "input": "What does Python print? print((18 ** 2) % 6)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0280", "category": "Instructions", "input": "Convert jade16 to uppercase.", "expected": "JADE16", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0281", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 16.", "expected": "{\"id\": 16}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 16}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0282", "category": "Classification", "input": "Classify as positive or negative: \"Order 17 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0283", "category": "Russian", "input": "В коробке 26 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "20", "lang": "ru"}
+{"id": "Kazakh-0284", "category": "Kazakh", "input": "Себетте 27 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "33", "lang": "kk"}
+{"id": "RAG-0285", "category": "RAG", "input": "Room 17 closes at 16:00. Room 18 closes at 21:30. When does room 17 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 17 closes at 16:00. Room 18 closes at 21:30.", "relevant": ["room-17"]}
+{"id": "Summarization-0286", "category": "Summarization", "input": "Note 16: The meeting was delayed. New date: May 17. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 17", "lang": "en"}
+{"id": "Agent-0287", "category": "Agent", "input": "Pick only the tool name for task 16: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0288", "category": "Arithmetic", "input": "Compute 94 - 6. % denotes the remainder.", "expected": "88", "lang": "en"}
+{"id": "Reasoning-0289", "category": "Reasoning", "input": "Continue the arithmetic sequence: 94, 100, 106, ?", "expected": "112", "lang": "en"}
+{"id": "Python-0290", "category": "Python", "input": "What does Python print? print((19 ** 2) % 6)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0291", "category": "Instructions", "input": "Convert ocean17 to uppercase.", "expected": "OCEAN17", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0292", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 17.", "expected": "{\"id\": 17}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 17}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0293", "category": "Classification", "input": "Classify as positive or negative: \"Order 18 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0294", "category": "Russian", "input": "В коробке 27 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "21", "lang": "ru"}
+{"id": "Kazakh-0295", "category": "Kazakh", "input": "Себетте 28 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "34", "lang": "kk"}
+{"id": "RAG-0296", "category": "RAG", "input": "Room 18 closes at 18:00. Room 19 closes at 21:30. When does room 18 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 18 closes at 18:00. Room 19 closes at 21:30.", "relevant": ["room-18"]}
+{"id": "Summarization-0297", "category": "Summarization", "input": "Note 17: The meeting was delayed. New date: May 18. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 18", "lang": "en"}
+{"id": "Agent-0298", "category": "Agent", "input": "Pick only the tool name for task 17: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0299", "category": "Arithmetic", "input": "Compute 47 * 10. % denotes the remainder.", "expected": "470", "lang": "en"}
+{"id": "Reasoning-0300", "category": "Reasoning", "input": "Continue the arithmetic sequence: 47, 57, 67, ?", "expected": "77", "lang": "en"}
+{"id": "Python-0301", "category": "Python", "input": "What does Python print? print((20 ** 2) % 10)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0302", "category": "Instructions", "input": "Convert ocean18 to uppercase.", "expected": "OCEAN18", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0303", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 18.", "expected": "{\"id\": 18}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 18}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0304", "category": "Classification", "input": "Classify as positive or negative: \"Order 19 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0305", "category": "Russian", "input": "В коробке 28 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "18", "lang": "ru"}
+{"id": "Kazakh-0306", "category": "Kazakh", "input": "Себетте 29 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "39", "lang": "kk"}
+{"id": "RAG-0307", "category": "RAG", "input": "Room 19 closes at 19:00. Room 20 closes at 21:30. When does room 19 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 19 closes at 19:00. Room 20 closes at 21:30.", "relevant": ["room-19"]}
+{"id": "Summarization-0308", "category": "Summarization", "input": "Note 18: The meeting was delayed. New date: May 19. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 19", "lang": "en"}
+{"id": "Agent-0309", "category": "Agent", "input": "Pick only the tool name for task 18: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0310", "category": "Arithmetic", "input": "Compute 50 % 9. % denotes the remainder.", "expected": "5", "lang": "en"}
+{"id": "Reasoning-0311", "category": "Reasoning", "input": "Continue the arithmetic sequence: 50, 59, 68, ?", "expected": "77", "lang": "en"}
+{"id": "Python-0312", "category": "Python", "input": "What does Python print? print((21 ** 2) % 9)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0313", "category": "Instructions", "input": "Convert river19 to uppercase.", "expected": "RIVER19", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0314", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 19.", "expected": "{\"id\": 19}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 19}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0315", "category": "Classification", "input": "Classify as positive or negative: \"Order 20 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0316", "category": "Russian", "input": "В коробке 29 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "20", "lang": "ru"}
+{"id": "Kazakh-0317", "category": "Kazakh", "input": "Себетте 30 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "39", "lang": "kk"}
+{"id": "RAG-0318", "category": "RAG", "input": "Room 20 closes at 10:00. Room 21 closes at 21:30. When does room 20 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 20 closes at 10:00. Room 21 closes at 21:30.", "relevant": ["room-20"]}
+{"id": "Summarization-0319", "category": "Summarization", "input": "Note 19: The meeting was delayed. New date: May 20. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 20", "lang": "en"}
+{"id": "Agent-0320", "category": "Agent", "input": "Pick only the tool name for task 19: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0321", "category": "Arithmetic", "input": "Compute 54 + 9. % denotes the remainder.", "expected": "63", "lang": "en"}
+{"id": "Reasoning-0322", "category": "Reasoning", "input": "Continue the arithmetic sequence: 54, 63, 72, ?", "expected": "81", "lang": "en"}
+{"id": "Python-0323", "category": "Python", "input": "What does Python print? print((22 ** 2) % 9)", "expected": "7", "lang": "en"}
+{"id": "Instructions-0324", "category": "Instructions", "input": "Convert jade20 to uppercase.", "expected": "JADE20", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0325", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 20.", "expected": "{\"id\": 20}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 20}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0326", "category": "Classification", "input": "Classify as positive or negative: \"Order 21 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0327", "category": "Russian", "input": "В коробке 30 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "21", "lang": "ru"}
+{"id": "Kazakh-0328", "category": "Kazakh", "input": "Себетте 31 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "40", "lang": "kk"}
+{"id": "RAG-0329", "category": "RAG", "input": "Room 21 closes at 14:00. Room 22 closes at 21:30. When does room 21 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 21 closes at 14:00. Room 22 closes at 21:30.", "relevant": ["room-21"]}
+{"id": "Summarization-0330", "category": "Summarization", "input": "Note 20: The meeting was delayed. New date: May 21. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 21", "lang": "en"}
+{"id": "Agent-0331", "category": "Agent", "input": "Pick only the tool name for task 20: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0332", "category": "Arithmetic", "input": "Compute 88 - 6. % denotes the remainder.", "expected": "82", "lang": "en"}
+{"id": "Reasoning-0333", "category": "Reasoning", "input": "Continue the arithmetic sequence: 88, 94, 100, ?", "expected": "106", "lang": "en"}
+{"id": "Python-0334", "category": "Python", "input": "What does Python print? print((23 ** 2) % 6)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0335", "category": "Instructions", "input": "Convert echo21 to uppercase.", "expected": "ECHO21", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0336", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 21.", "expected": "{\"id\": 21}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 21}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0337", "category": "Classification", "input": "Classify as positive or negative: \"Order 22 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0338", "category": "Russian", "input": "В коробке 31 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "25", "lang": "ru"}
+{"id": "Kazakh-0339", "category": "Kazakh", "input": "Себетте 32 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "38", "lang": "kk"}
+{"id": "RAG-0340", "category": "RAG", "input": "Room 22 closes at 12:00. Room 23 closes at 21:30. When does room 22 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 22 closes at 12:00. Room 23 closes at 21:30.", "relevant": ["room-22"]}
+{"id": "Summarization-0341", "category": "Summarization", "input": "Note 21: The meeting was delayed. New date: May 22. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 22", "lang": "en"}
+{"id": "Agent-0342", "category": "Agent", "input": "Pick only the tool name for task 21: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0343", "category": "Arithmetic", "input": "Compute 50 * 6. % denotes the remainder.", "expected": "300", "lang": "en"}
+{"id": "Reasoning-0344", "category": "Reasoning", "input": "Continue the arithmetic sequence: 50, 56, 62, ?", "expected": "68", "lang": "en"}
+{"id": "Python-0345", "category": "Python", "input": "What does Python print? print((24 ** 2) % 6)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0346", "category": "Instructions", "input": "Convert echo22 to uppercase.", "expected": "ECHO22", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0347", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 22.", "expected": "{\"id\": 22}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 22}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0348", "category": "Classification", "input": "Classify as positive or negative: \"Order 23 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0349", "category": "Russian", "input": "В коробке 32 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "26", "lang": "ru"}
+{"id": "Kazakh-0350", "category": "Kazakh", "input": "Себетте 33 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "39", "lang": "kk"}
+{"id": "RAG-0351", "category": "RAG", "input": "Room 23 closes at 10:00. Room 24 closes at 21:30. When does room 23 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 23 closes at 10:00. Room 24 closes at 21:30.", "relevant": ["room-23"]}
+{"id": "Summarization-0352", "category": "Summarization", "input": "Note 22: The meeting was delayed. New date: May 23. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 23", "lang": "en"}
+{"id": "Agent-0353", "category": "Agent", "input": "Pick only the tool name for task 22: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0354", "category": "Arithmetic", "input": "Compute 58 % 6. % denotes the remainder.", "expected": "4", "lang": "en"}
+{"id": "Reasoning-0355", "category": "Reasoning", "input": "Continue the arithmetic sequence: 58, 64, 70, ?", "expected": "76", "lang": "en"}
+{"id": "Python-0356", "category": "Python", "input": "What does Python print? print((25 ** 2) % 6)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0357", "category": "Instructions", "input": "Convert ocean23 to uppercase.", "expected": "OCEAN23", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0358", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 23.", "expected": "{\"id\": 23}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 23}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0359", "category": "Classification", "input": "Classify as positive or negative: \"Order 24 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0360", "category": "Russian", "input": "В коробке 33 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "27", "lang": "ru"}
+{"id": "Kazakh-0361", "category": "Kazakh", "input": "Себетте 34 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "40", "lang": "kk"}
+{"id": "RAG-0362", "category": "RAG", "input": "Room 24 closes at 18:00. Room 25 closes at 21:30. When does room 24 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 24 closes at 18:00. Room 25 closes at 21:30.", "relevant": ["room-24"]}
+{"id": "Summarization-0363", "category": "Summarization", "input": "Note 23: The meeting was delayed. New date: May 24. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 24", "lang": "en"}
+{"id": "Agent-0364", "category": "Agent", "input": "Pick only the tool name for task 23: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0365", "category": "Arithmetic", "input": "Compute 43 + 9. % denotes the remainder.", "expected": "52", "lang": "en"}
+{"id": "Reasoning-0366", "category": "Reasoning", "input": "Continue the arithmetic sequence: 43, 52, 61, ?", "expected": "70", "lang": "en"}
+{"id": "Python-0367", "category": "Python", "input": "What does Python print? print((26 ** 2) % 9)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0368", "category": "Instructions", "input": "Convert river24 to uppercase.", "expected": "RIVER24", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0369", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 24.", "expected": "{\"id\": 24}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 24}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0370", "category": "Classification", "input": "Classify as positive or negative: \"Order 25 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0371", "category": "Russian", "input": "В коробке 34 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "25", "lang": "ru"}
+{"id": "Kazakh-0372", "category": "Kazakh", "input": "Себетте 35 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "44", "lang": "kk"}
+{"id": "RAG-0373", "category": "RAG", "input": "Room 25 closes at 15:00. Room 26 closes at 21:30. When does room 25 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 25 closes at 15:00. Room 26 closes at 21:30.", "relevant": ["room-25"]}
+{"id": "Summarization-0374", "category": "Summarization", "input": "Note 24: The meeting was delayed. New date: May 25. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 25", "lang": "en"}
+{"id": "Agent-0375", "category": "Agent", "input": "Pick only the tool name for task 24: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0376", "category": "Arithmetic", "input": "Compute 49 - 5. % denotes the remainder.", "expected": "44", "lang": "en"}
+{"id": "Reasoning-0377", "category": "Reasoning", "input": "Continue the arithmetic sequence: 49, 54, 59, ?", "expected": "64", "lang": "en"}
+{"id": "Python-0378", "category": "Python", "input": "What does Python print? print((27 ** 2) % 5)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0379", "category": "Instructions", "input": "Convert jade25 to uppercase.", "expected": "JADE25", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0380", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 25.", "expected": "{\"id\": 25}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 25}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0381", "category": "Classification", "input": "Classify as positive or negative: \"Order 26 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0382", "category": "Russian", "input": "В коробке 35 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "30", "lang": "ru"}
+{"id": "Kazakh-0383", "category": "Kazakh", "input": "Себетте 36 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "41", "lang": "kk"}
+{"id": "RAG-0384", "category": "RAG", "input": "Room 26 closes at 9:00. Room 27 closes at 21:30. When does room 26 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 26 closes at 9:00. Room 27 closes at 21:30.", "relevant": ["room-26"]}
+{"id": "Summarization-0385", "category": "Summarization", "input": "Note 25: The meeting was delayed. New date: May 26. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 26", "lang": "en"}
+{"id": "Agent-0386", "category": "Agent", "input": "Pick only the tool name for task 25: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0387", "category": "Arithmetic", "input": "Compute 88 * 4. % denotes the remainder.", "expected": "352", "lang": "en"}
+{"id": "Reasoning-0388", "category": "Reasoning", "input": "Continue the arithmetic sequence: 88, 92, 96, ?", "expected": "100", "lang": "en"}
+{"id": "Python-0389", "category": "Python", "input": "What does Python print? print((28 ** 2) % 4)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0390", "category": "Instructions", "input": "Convert cloud26 to uppercase.", "expected": "CLOUD26", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0391", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 26.", "expected": "{\"id\": 26}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 26}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0392", "category": "Classification", "input": "Classify as positive or negative: \"Order 27 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0393", "category": "Russian", "input": "В коробке 36 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "32", "lang": "ru"}
+{"id": "Kazakh-0394", "category": "Kazakh", "input": "Себетте 37 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "41", "lang": "kk"}
+{"id": "RAG-0395", "category": "RAG", "input": "Room 27 closes at 12:00. Room 28 closes at 21:30. When does room 27 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 27 closes at 12:00. Room 28 closes at 21:30.", "relevant": ["room-27"]}
+{"id": "Summarization-0396", "category": "Summarization", "input": "Note 26: The meeting was delayed. New date: May 27. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 27", "lang": "en"}
+{"id": "Agent-0397", "category": "Agent", "input": "Pick only the tool name for task 26: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0398", "category": "Arithmetic", "input": "Compute 21 % 6. % denotes the remainder.", "expected": "3", "lang": "en"}
+{"id": "Reasoning-0399", "category": "Reasoning", "input": "Continue the arithmetic sequence: 21, 27, 33, ?", "expected": "39", "lang": "en"}
+{"id": "Python-0400", "category": "Python", "input": "What does Python print? print((29 ** 2) % 6)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0401", "category": "Instructions", "input": "Convert ocean27 to uppercase.", "expected": "OCEAN27", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0402", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 27.", "expected": "{\"id\": 27}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 27}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0403", "category": "Classification", "input": "Classify as positive or negative: \"Order 28 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0404", "category": "Russian", "input": "В коробке 37 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "31", "lang": "ru"}
+{"id": "Kazakh-0405", "category": "Kazakh", "input": "Себетте 38 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "44", "lang": "kk"}
+{"id": "RAG-0406", "category": "RAG", "input": "Room 28 closes at 17:00. Room 29 closes at 21:30. When does room 28 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 28 closes at 17:00. Room 29 closes at 21:30.", "relevant": ["room-28"]}
+{"id": "Summarization-0407", "category": "Summarization", "input": "Note 27: The meeting was delayed. New date: May 28. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 28", "lang": "en"}
+{"id": "Agent-0408", "category": "Agent", "input": "Pick only the tool name for task 27: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0409", "category": "Arithmetic", "input": "Compute 22 + 7. % denotes the remainder.", "expected": "29", "lang": "en"}
+{"id": "Reasoning-0410", "category": "Reasoning", "input": "Continue the arithmetic sequence: 22, 29, 36, ?", "expected": "43", "lang": "en"}
+{"id": "Python-0411", "category": "Python", "input": "What does Python print? print((30 ** 2) % 7)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0412", "category": "Instructions", "input": "Convert ocean28 to uppercase.", "expected": "OCEAN28", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0413", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 28.", "expected": "{\"id\": 28}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 28}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0414", "category": "Classification", "input": "Classify as positive or negative: \"Order 29 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0415", "category": "Russian", "input": "В коробке 38 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "31", "lang": "ru"}
+{"id": "Kazakh-0416", "category": "Kazakh", "input": "Себетте 39 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "46", "lang": "kk"}
+{"id": "RAG-0417", "category": "RAG", "input": "Room 29 closes at 18:00. Room 30 closes at 21:30. When does room 29 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 29 closes at 18:00. Room 30 closes at 21:30.", "relevant": ["room-29"]}
+{"id": "Summarization-0418", "category": "Summarization", "input": "Note 28: The meeting was delayed. New date: May 1. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 1", "lang": "en"}
+{"id": "Agent-0419", "category": "Agent", "input": "Pick only the tool name for task 28: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0420", "category": "Arithmetic", "input": "Compute 53 - 8. % denotes the remainder.", "expected": "45", "lang": "en"}
+{"id": "Reasoning-0421", "category": "Reasoning", "input": "Continue the arithmetic sequence: 53, 61, 69, ?", "expected": "77", "lang": "en"}
+{"id": "Python-0422", "category": "Python", "input": "What does Python print? print((31 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0423", "category": "Instructions", "input": "Convert jade29 to uppercase.", "expected": "JADE29", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0424", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 29.", "expected": "{\"id\": 29}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 29}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0425", "category": "Classification", "input": "Classify as positive or negative: \"Order 30 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0426", "category": "Russian", "input": "В коробке 39 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "31", "lang": "ru"}
+{"id": "Kazakh-0427", "category": "Kazakh", "input": "Себетте 40 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "48", "lang": "kk"}
+{"id": "RAG-0428", "category": "RAG", "input": "Room 30 closes at 13:00. Room 31 closes at 21:30. When does room 30 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 30 closes at 13:00. Room 31 closes at 21:30.", "relevant": ["room-30"]}
+{"id": "Summarization-0429", "category": "Summarization", "input": "Note 29: The meeting was delayed. New date: May 2. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 2", "lang": "en"}
+{"id": "Agent-0430", "category": "Agent", "input": "Pick only the tool name for task 29: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0431", "category": "Arithmetic", "input": "Compute 74 * 3. % denotes the remainder.", "expected": "222", "lang": "en"}
+{"id": "Reasoning-0432", "category": "Reasoning", "input": "Continue the arithmetic sequence: 74, 77, 80, ?", "expected": "83", "lang": "en"}
+{"id": "Python-0433", "category": "Python", "input": "What does Python print? print((32 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0434", "category": "Instructions", "input": "Convert jade30 to uppercase.", "expected": "JADE30", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0435", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 30.", "expected": "{\"id\": 30}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 30}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0436", "category": "Classification", "input": "Classify as positive or negative: \"Order 31 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0437", "category": "Russian", "input": "В коробке 40 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "37", "lang": "ru"}
+{"id": "Kazakh-0438", "category": "Kazakh", "input": "Себетте 41 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "44", "lang": "kk"}
+{"id": "RAG-0439", "category": "RAG", "input": "Room 31 closes at 10:00. Room 32 closes at 21:30. When does room 31 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 31 closes at 10:00. Room 32 closes at 21:30.", "relevant": ["room-31"]}
+{"id": "Summarization-0440", "category": "Summarization", "input": "Note 30: The meeting was delayed. New date: May 3. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 3", "lang": "en"}
+{"id": "Agent-0441", "category": "Agent", "input": "Pick only the tool name for task 30: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0442", "category": "Arithmetic", "input": "Compute 85 % 7. % denotes the remainder.", "expected": "1", "lang": "en"}
+{"id": "Reasoning-0443", "category": "Reasoning", "input": "Continue the arithmetic sequence: 85, 92, 99, ?", "expected": "106", "lang": "en"}
+{"id": "Python-0444", "category": "Python", "input": "What does Python print? print((33 ** 2) % 7)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0445", "category": "Instructions", "input": "Convert ocean31 to uppercase.", "expected": "OCEAN31", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0446", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 31.", "expected": "{\"id\": 31}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 31}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0447", "category": "Classification", "input": "Classify as positive or negative: \"Order 32 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0448", "category": "Russian", "input": "В коробке 41 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "34", "lang": "ru"}
+{"id": "Kazakh-0449", "category": "Kazakh", "input": "Себетте 42 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "49", "lang": "kk"}
+{"id": "RAG-0450", "category": "RAG", "input": "Room 32 closes at 9:00. Room 33 closes at 21:30. When does room 32 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 32 closes at 9:00. Room 33 closes at 21:30.", "relevant": ["room-32"]}
+{"id": "Summarization-0451", "category": "Summarization", "input": "Note 31: The meeting was delayed. New date: May 4. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 4", "lang": "en"}
+{"id": "Agent-0452", "category": "Agent", "input": "Pick only the tool name for task 31: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0453", "category": "Arithmetic", "input": "Compute 52 + 11. % denotes the remainder.", "expected": "63", "lang": "en"}
+{"id": "Reasoning-0454", "category": "Reasoning", "input": "Continue the arithmetic sequence: 52, 63, 74, ?", "expected": "85", "lang": "en"}
+{"id": "Python-0455", "category": "Python", "input": "What does Python print? print((34 ** 2) % 11)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0456", "category": "Instructions", "input": "Convert echo32 to uppercase.", "expected": "ECHO32", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0457", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 32.", "expected": "{\"id\": 32}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 32}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0458", "category": "Classification", "input": "Classify as positive or negative: \"Order 33 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0459", "category": "Russian", "input": "В коробке 42 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "31", "lang": "ru"}
+{"id": "Kazakh-0460", "category": "Kazakh", "input": "Себетте 43 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "54", "lang": "kk"}
+{"id": "RAG-0461", "category": "RAG", "input": "Room 33 closes at 12:00. Room 34 closes at 21:30. When does room 33 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 33 closes at 12:00. Room 34 closes at 21:30.", "relevant": ["room-33"]}
+{"id": "Summarization-0462", "category": "Summarization", "input": "Note 32: The meeting was delayed. New date: May 5. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 5", "lang": "en"}
+{"id": "Agent-0463", "category": "Agent", "input": "Pick only the tool name for task 32: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0464", "category": "Arithmetic", "input": "Compute 49 - 2. % denotes the remainder.", "expected": "47", "lang": "en"}
+{"id": "Reasoning-0465", "category": "Reasoning", "input": "Continue the arithmetic sequence: 49, 51, 53, ?", "expected": "55", "lang": "en"}
+{"id": "Python-0466", "category": "Python", "input": "What does Python print? print((35 ** 2) % 2)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0467", "category": "Instructions", "input": "Convert ocean33 to uppercase.", "expected": "OCEAN33", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0468", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 33.", "expected": "{\"id\": 33}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 33}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0469", "category": "Classification", "input": "Classify as positive or negative: \"Order 34 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0470", "category": "Russian", "input": "В коробке 43 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "41", "lang": "ru"}
+{"id": "Kazakh-0471", "category": "Kazakh", "input": "Себетте 44 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "46", "lang": "kk"}
+{"id": "RAG-0472", "category": "RAG", "input": "Room 34 closes at 9:00. Room 35 closes at 21:30. When does room 34 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 34 closes at 9:00. Room 35 closes at 21:30.", "relevant": ["room-34"]}
+{"id": "Summarization-0473", "category": "Summarization", "input": "Note 33: The meeting was delayed. New date: May 6. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 6", "lang": "en"}
+{"id": "Agent-0474", "category": "Agent", "input": "Pick only the tool name for task 33: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0475", "category": "Arithmetic", "input": "Compute 74 * 11. % denotes the remainder.", "expected": "814", "lang": "en"}
+{"id": "Reasoning-0476", "category": "Reasoning", "input": "Continue the arithmetic sequence: 74, 85, 96, ?", "expected": "107", "lang": "en"}
+{"id": "Python-0477", "category": "Python", "input": "What does Python print? print((36 ** 2) % 11)", "expected": "9", "lang": "en"}
+{"id": "Instructions-0478", "category": "Instructions", "input": "Convert echo34 to uppercase.", "expected": "ECHO34", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0479", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 34.", "expected": "{\"id\": 34}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 34}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0480", "category": "Classification", "input": "Classify as positive or negative: \"Order 35 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0481", "category": "Russian", "input": "В коробке 44 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "33", "lang": "ru"}
+{"id": "Kazakh-0482", "category": "Kazakh", "input": "Себетте 45 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "56", "lang": "kk"}
+{"id": "RAG-0483", "category": "RAG", "input": "Room 35 closes at 10:00. Room 36 closes at 21:30. When does room 35 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 35 closes at 10:00. Room 36 closes at 21:30.", "relevant": ["room-35"]}
+{"id": "Summarization-0484", "category": "Summarization", "input": "Note 34: The meeting was delayed. New date: May 7. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 7", "lang": "en"}
+{"id": "Agent-0485", "category": "Agent", "input": "Pick only the tool name for task 34: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0486", "category": "Arithmetic", "input": "Compute 59 % 4. % denotes the remainder.", "expected": "3", "lang": "en"}
+{"id": "Reasoning-0487", "category": "Reasoning", "input": "Continue the arithmetic sequence: 59, 63, 67, ?", "expected": "71", "lang": "en"}
+{"id": "Python-0488", "category": "Python", "input": "What does Python print? print((37 ** 2) % 4)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0489", "category": "Instructions", "input": "Convert ocean35 to uppercase.", "expected": "OCEAN35", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0490", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 35.", "expected": "{\"id\": 35}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 35}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0491", "category": "Classification", "input": "Classify as positive or negative: \"Order 36 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0492", "category": "Russian", "input": "В коробке 45 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "41", "lang": "ru"}
+{"id": "Kazakh-0493", "category": "Kazakh", "input": "Себетте 46 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "50", "lang": "kk"}
+{"id": "RAG-0494", "category": "RAG", "input": "Room 36 closes at 19:00. Room 37 closes at 21:30. When does room 36 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 36 closes at 19:00. Room 37 closes at 21:30.", "relevant": ["room-36"]}
+{"id": "Summarization-0495", "category": "Summarization", "input": "Note 35: The meeting was delayed. New date: May 8. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 8", "lang": "en"}
+{"id": "Agent-0496", "category": "Agent", "input": "Pick only the tool name for task 35: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0497", "category": "Arithmetic", "input": "Compute 47 + 10. % denotes the remainder.", "expected": "57", "lang": "en"}
+{"id": "Reasoning-0498", "category": "Reasoning", "input": "Continue the arithmetic sequence: 47, 57, 67, ?", "expected": "77", "lang": "en"}
+{"id": "Python-0499", "category": "Python", "input": "What does Python print? print((38 ** 2) % 10)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0500", "category": "Instructions", "input": "Convert river36 to uppercase.", "expected": "RIVER36", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0501", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 36.", "expected": "{\"id\": 36}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 36}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0502", "category": "Classification", "input": "Classify as positive or negative: \"Order 37 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0503", "category": "Russian", "input": "В коробке 46 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "36", "lang": "ru"}
+{"id": "Kazakh-0504", "category": "Kazakh", "input": "Себетте 47 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "57", "lang": "kk"}
+{"id": "RAG-0505", "category": "RAG", "input": "Room 37 closes at 19:00. Room 38 closes at 21:30. When does room 37 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 37 closes at 19:00. Room 38 closes at 21:30.", "relevant": ["room-37"]}
+{"id": "Summarization-0506", "category": "Summarization", "input": "Note 36: The meeting was delayed. New date: May 9. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 9", "lang": "en"}
+{"id": "Agent-0507", "category": "Agent", "input": "Pick only the tool name for task 36: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0508", "category": "Arithmetic", "input": "Compute 64 - 11. % denotes the remainder.", "expected": "53", "lang": "en"}
+{"id": "Reasoning-0509", "category": "Reasoning", "input": "Continue the arithmetic sequence: 64, 75, 86, ?", "expected": "97", "lang": "en"}
+{"id": "Python-0510", "category": "Python", "input": "What does Python print? print((39 ** 2) % 11)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0511", "category": "Instructions", "input": "Convert ocean37 to uppercase.", "expected": "OCEAN37", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0512", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 37.", "expected": "{\"id\": 37}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 37}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0513", "category": "Classification", "input": "Classify as positive or negative: \"Order 38 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0514", "category": "Russian", "input": "В коробке 47 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "36", "lang": "ru"}
+{"id": "Kazakh-0515", "category": "Kazakh", "input": "Себетте 48 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "59", "lang": "kk"}
+{"id": "RAG-0516", "category": "RAG", "input": "Room 38 closes at 12:00. Room 39 closes at 21:30. When does room 38 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 38 closes at 12:00. Room 39 closes at 21:30.", "relevant": ["room-38"]}
+{"id": "Summarization-0517", "category": "Summarization", "input": "Note 37: The meeting was delayed. New date: May 10. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 10", "lang": "en"}
+{"id": "Agent-0518", "category": "Agent", "input": "Pick only the tool name for task 37: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0519", "category": "Arithmetic", "input": "Compute 57 * 3. % denotes the remainder.", "expected": "171", "lang": "en"}
+{"id": "Reasoning-0520", "category": "Reasoning", "input": "Continue the arithmetic sequence: 57, 60, 63, ?", "expected": "66", "lang": "en"}
+{"id": "Python-0521", "category": "Python", "input": "What does Python print? print((40 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0522", "category": "Instructions", "input": "Convert river38 to uppercase.", "expected": "RIVER38", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0523", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 38.", "expected": "{\"id\": 38}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 38}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0524", "category": "Classification", "input": "Classify as positive or negative: \"Order 39 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0525", "category": "Russian", "input": "В коробке 48 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "45", "lang": "ru"}
+{"id": "Kazakh-0526", "category": "Kazakh", "input": "Себетте 49 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "52", "lang": "kk"}
+{"id": "RAG-0527", "category": "RAG", "input": "Room 39 closes at 17:00. Room 40 closes at 21:30. When does room 39 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 39 closes at 17:00. Room 40 closes at 21:30.", "relevant": ["room-39"]}
+{"id": "Summarization-0528", "category": "Summarization", "input": "Note 38: The meeting was delayed. New date: May 11. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 11", "lang": "en"}
+{"id": "Agent-0529", "category": "Agent", "input": "Pick only the tool name for task 38: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0530", "category": "Arithmetic", "input": "Compute 61 % 8. % denotes the remainder.", "expected": "5", "lang": "en"}
+{"id": "Reasoning-0531", "category": "Reasoning", "input": "Continue the arithmetic sequence: 61, 69, 77, ?", "expected": "85", "lang": "en"}
+{"id": "Python-0532", "category": "Python", "input": "What does Python print? print((41 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0533", "category": "Instructions", "input": "Convert echo39 to uppercase.", "expected": "ECHO39", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0534", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 39.", "expected": "{\"id\": 39}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 39}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0535", "category": "Classification", "input": "Classify as positive or negative: \"Order 40 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0536", "category": "Russian", "input": "В коробке 49 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "41", "lang": "ru"}
+{"id": "Kazakh-0537", "category": "Kazakh", "input": "Себетте 50 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "58", "lang": "kk"}
+{"id": "RAG-0538", "category": "RAG", "input": "Room 40 closes at 9:00. Room 41 closes at 21:30. When does room 40 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 40 closes at 9:00. Room 41 closes at 21:30.", "relevant": ["room-40"]}
+{"id": "Summarization-0539", "category": "Summarization", "input": "Note 39: The meeting was delayed. New date: May 12. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 12", "lang": "en"}
+{"id": "Agent-0540", "category": "Agent", "input": "Pick only the tool name for task 39: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0541", "category": "Arithmetic", "input": "Compute 88 + 5. % denotes the remainder.", "expected": "93", "lang": "en"}
+{"id": "Reasoning-0542", "category": "Reasoning", "input": "Continue the arithmetic sequence: 88, 93, 98, ?", "expected": "103", "lang": "en"}
+{"id": "Python-0543", "category": "Python", "input": "What does Python print? print((42 ** 2) % 5)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0544", "category": "Instructions", "input": "Convert river40 to uppercase.", "expected": "RIVER40", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0545", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 40.", "expected": "{\"id\": 40}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 40}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0546", "category": "Classification", "input": "Classify as positive or negative: \"Order 41 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0547", "category": "Russian", "input": "В коробке 50 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "45", "lang": "ru"}
+{"id": "Kazakh-0548", "category": "Kazakh", "input": "Себетте 51 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "56", "lang": "kk"}
+{"id": "RAG-0549", "category": "RAG", "input": "Room 41 closes at 12:00. Room 42 closes at 21:30. When does room 41 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 41 closes at 12:00. Room 42 closes at 21:30.", "relevant": ["room-41"]}
+{"id": "Summarization-0550", "category": "Summarization", "input": "Note 40: The meeting was delayed. New date: May 13. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 13", "lang": "en"}
+{"id": "Agent-0551", "category": "Agent", "input": "Pick only the tool name for task 40: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0552", "category": "Arithmetic", "input": "Compute 51 - 8. % denotes the remainder.", "expected": "43", "lang": "en"}
+{"id": "Reasoning-0553", "category": "Reasoning", "input": "Continue the arithmetic sequence: 51, 59, 67, ?", "expected": "75", "lang": "en"}
+{"id": "Python-0554", "category": "Python", "input": "What does Python print? print((43 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0555", "category": "Instructions", "input": "Convert cloud41 to uppercase.", "expected": "CLOUD41", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0556", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 41.", "expected": "{\"id\": 41}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 41}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0557", "category": "Classification", "input": "Classify as positive or negative: \"Order 42 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0558", "category": "Russian", "input": "В коробке 51 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "43", "lang": "ru"}
+{"id": "Kazakh-0559", "category": "Kazakh", "input": "Себетте 52 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "60", "lang": "kk"}
+{"id": "RAG-0560", "category": "RAG", "input": "Room 42 closes at 11:00. Room 43 closes at 21:30. When does room 42 close? Use H:MM.", "expected": "11:00", "lang": "en", "context": "Room 42 closes at 11:00. Room 43 closes at 21:30.", "relevant": ["room-42"]}
+{"id": "Summarization-0561", "category": "Summarization", "input": "Note 41: The meeting was delayed. New date: May 14. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 14", "lang": "en"}
+{"id": "Agent-0562", "category": "Agent", "input": "Pick only the tool name for task 41: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0563", "category": "Arithmetic", "input": "Compute 92 * 11. % denotes the remainder.", "expected": "1012", "lang": "en"}
+{"id": "Reasoning-0564", "category": "Reasoning", "input": "Continue the arithmetic sequence: 92, 103, 114, ?", "expected": "125", "lang": "en"}
+{"id": "Python-0565", "category": "Python", "input": "What does Python print? print((44 ** 2) % 11)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0566", "category": "Instructions", "input": "Convert river42 to uppercase.", "expected": "RIVER42", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0567", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 42.", "expected": "{\"id\": 42}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 42}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0568", "category": "Classification", "input": "Classify as positive or negative: \"Order 43 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0569", "category": "Russian", "input": "В коробке 52 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "41", "lang": "ru"}
+{"id": "Kazakh-0570", "category": "Kazakh", "input": "Себетте 53 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "64", "lang": "kk"}
+{"id": "RAG-0571", "category": "RAG", "input": "Room 43 closes at 16:00. Room 44 closes at 21:30. When does room 43 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 43 closes at 16:00. Room 44 closes at 21:30.", "relevant": ["room-43"]}
+{"id": "Summarization-0572", "category": "Summarization", "input": "Note 42: The meeting was delayed. New date: May 15. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 15", "lang": "en"}
+{"id": "Agent-0573", "category": "Agent", "input": "Pick only the tool name for task 42: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0574", "category": "Arithmetic", "input": "Compute 30 % 8. % denotes the remainder.", "expected": "6", "lang": "en"}
+{"id": "Reasoning-0575", "category": "Reasoning", "input": "Continue the arithmetic sequence: 30, 38, 46, ?", "expected": "54", "lang": "en"}
+{"id": "Python-0576", "category": "Python", "input": "What does Python print? print((45 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0577", "category": "Instructions", "input": "Convert river43 to uppercase.", "expected": "RIVER43", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0578", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 43.", "expected": "{\"id\": 43}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 43}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0579", "category": "Classification", "input": "Classify as positive or negative: \"Order 44 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0580", "category": "Russian", "input": "В коробке 53 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "45", "lang": "ru"}
+{"id": "Kazakh-0581", "category": "Kazakh", "input": "Себетте 54 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "62", "lang": "kk"}
+{"id": "RAG-0582", "category": "RAG", "input": "Room 44 closes at 14:00. Room 45 closes at 21:30. When does room 44 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 44 closes at 14:00. Room 45 closes at 21:30.", "relevant": ["room-44"]}
+{"id": "Summarization-0583", "category": "Summarization", "input": "Note 43: The meeting was delayed. New date: May 16. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 16", "lang": "en"}
+{"id": "Agent-0584", "category": "Agent", "input": "Pick only the tool name for task 43: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0585", "category": "Arithmetic", "input": "Compute 29 + 9. % denotes the remainder.", "expected": "38", "lang": "en"}
+{"id": "Reasoning-0586", "category": "Reasoning", "input": "Continue the arithmetic sequence: 29, 38, 47, ?", "expected": "56", "lang": "en"}
+{"id": "Python-0587", "category": "Python", "input": "What does Python print? print((46 ** 2) % 9)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0588", "category": "Instructions", "input": "Convert river44 to uppercase.", "expected": "RIVER44", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0589", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 44.", "expected": "{\"id\": 44}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 44}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0590", "category": "Classification", "input": "Classify as positive or negative: \"Order 45 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0591", "category": "Russian", "input": "В коробке 54 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "45", "lang": "ru"}
+{"id": "Kazakh-0592", "category": "Kazakh", "input": "Себетте 55 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "64", "lang": "kk"}
+{"id": "RAG-0593", "category": "RAG", "input": "Room 45 closes at 13:00. Room 46 closes at 21:30. When does room 45 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 45 closes at 13:00. Room 46 closes at 21:30.", "relevant": ["room-45"]}
+{"id": "Summarization-0594", "category": "Summarization", "input": "Note 44: The meeting was delayed. New date: May 17. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 17", "lang": "en"}
+{"id": "Agent-0595", "category": "Agent", "input": "Pick only the tool name for task 44: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0596", "category": "Arithmetic", "input": "Compute 65 - 10. % denotes the remainder.", "expected": "55", "lang": "en"}
+{"id": "Reasoning-0597", "category": "Reasoning", "input": "Continue the arithmetic sequence: 65, 75, 85, ?", "expected": "95", "lang": "en"}
+{"id": "Python-0598", "category": "Python", "input": "What does Python print? print((47 ** 2) % 10)", "expected": "9", "lang": "en"}
+{"id": "Instructions-0599", "category": "Instructions", "input": "Convert cloud45 to uppercase.", "expected": "CLOUD45", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0600", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 45.", "expected": "{\"id\": 45}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 45}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0601", "category": "Classification", "input": "Classify as positive or negative: \"Order 46 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0602", "category": "Russian", "input": "В коробке 55 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "45", "lang": "ru"}
+{"id": "Kazakh-0603", "category": "Kazakh", "input": "Себетте 56 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "66", "lang": "kk"}
+{"id": "RAG-0604", "category": "RAG", "input": "Room 46 closes at 13:00. Room 47 closes at 21:30. When does room 46 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 46 closes at 13:00. Room 47 closes at 21:30.", "relevant": ["room-46"]}
+{"id": "Summarization-0605", "category": "Summarization", "input": "Note 45: The meeting was delayed. New date: May 18. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 18", "lang": "en"}
+{"id": "Agent-0606", "category": "Agent", "input": "Pick only the tool name for task 45: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0607", "category": "Arithmetic", "input": "Compute 90 * 10. % denotes the remainder.", "expected": "900", "lang": "en"}
+{"id": "Reasoning-0608", "category": "Reasoning", "input": "Continue the arithmetic sequence: 90, 100, 110, ?", "expected": "120", "lang": "en"}
+{"id": "Python-0609", "category": "Python", "input": "What does Python print? print((48 ** 2) % 10)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0610", "category": "Instructions", "input": "Convert echo46 to uppercase.", "expected": "ECHO46", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0611", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 46.", "expected": "{\"id\": 46}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 46}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0612", "category": "Classification", "input": "Classify as positive or negative: \"Order 47 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0613", "category": "Russian", "input": "В коробке 56 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "46", "lang": "ru"}
+{"id": "Kazakh-0614", "category": "Kazakh", "input": "Себетте 57 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "67", "lang": "kk"}
+{"id": "RAG-0615", "category": "RAG", "input": "Room 47 closes at 14:00. Room 48 closes at 21:30. When does room 47 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 47 closes at 14:00. Room 48 closes at 21:30.", "relevant": ["room-47"]}
+{"id": "Summarization-0616", "category": "Summarization", "input": "Note 46: The meeting was delayed. New date: May 19. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 19", "lang": "en"}
+{"id": "Agent-0617", "category": "Agent", "input": "Pick only the tool name for task 46: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0618", "category": "Arithmetic", "input": "Compute 22 % 3. % denotes the remainder.", "expected": "1", "lang": "en"}
+{"id": "Reasoning-0619", "category": "Reasoning", "input": "Continue the arithmetic sequence: 22, 25, 28, ?", "expected": "31", "lang": "en"}
+{"id": "Python-0620", "category": "Python", "input": "What does Python print? print((49 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0621", "category": "Instructions", "input": "Convert ocean47 to uppercase.", "expected": "OCEAN47", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0622", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 47.", "expected": "{\"id\": 47}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 47}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0623", "category": "Classification", "input": "Classify as positive or negative: \"Order 48 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0624", "category": "Russian", "input": "В коробке 57 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "54", "lang": "ru"}
+{"id": "Kazakh-0625", "category": "Kazakh", "input": "Себетте 58 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "61", "lang": "kk"}
+{"id": "RAG-0626", "category": "RAG", "input": "Room 48 closes at 18:00. Room 49 closes at 21:30. When does room 48 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 48 closes at 18:00. Room 49 closes at 21:30.", "relevant": ["room-48"]}
+{"id": "Summarization-0627", "category": "Summarization", "input": "Note 47: The meeting was delayed. New date: May 20. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 20", "lang": "en"}
+{"id": "Agent-0628", "category": "Agent", "input": "Pick only the tool name for task 47: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0629", "category": "Arithmetic", "input": "Compute 62 + 9. % denotes the remainder.", "expected": "71", "lang": "en"}
+{"id": "Reasoning-0630", "category": "Reasoning", "input": "Continue the arithmetic sequence: 62, 71, 80, ?", "expected": "89", "lang": "en"}
+{"id": "Python-0631", "category": "Python", "input": "What does Python print? print((50 ** 2) % 9)", "expected": "7", "lang": "en"}
+{"id": "Instructions-0632", "category": "Instructions", "input": "Convert ocean48 to uppercase.", "expected": "OCEAN48", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0633", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 48.", "expected": "{\"id\": 48}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 48}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0634", "category": "Classification", "input": "Classify as positive or negative: \"Order 49 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0635", "category": "Russian", "input": "В коробке 58 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "49", "lang": "ru"}
+{"id": "Kazakh-0636", "category": "Kazakh", "input": "Себетте 59 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "68", "lang": "kk"}
+{"id": "RAG-0637", "category": "RAG", "input": "Room 49 closes at 10:00. Room 50 closes at 21:30. When does room 49 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 49 closes at 10:00. Room 50 closes at 21:30.", "relevant": ["room-49"]}
+{"id": "Summarization-0638", "category": "Summarization", "input": "Note 48: The meeting was delayed. New date: May 21. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 21", "lang": "en"}
+{"id": "Agent-0639", "category": "Agent", "input": "Pick only the tool name for task 48: calculate a sum", "expected": "calculator", "lang": "en"}
+{"id": "Arithmetic-0640", "category": "Arithmetic", "input": "Compute 19 - 7. % denotes the remainder.", "expected": "12", "lang": "en"}
+{"id": "Reasoning-0641", "category": "Reasoning", "input": "Continue the arithmetic sequence: 19, 26, 33, ?", "expected": "40", "lang": "en"}
+{"id": "Python-0642", "category": "Python", "input": "What does Python print? print((51 ** 2) % 7)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0643", "category": "Instructions", "input": "Convert jade49 to uppercase.", "expected": "JADE49", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0644", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 49.", "expected": "{\"id\": 49}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 49}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0645", "category": "Classification", "input": "Classify as positive or negative: \"Order 50 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0646", "category": "Russian", "input": "В коробке 59 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "52", "lang": "ru"}
+{"id": "Kazakh-0647", "category": "Kazakh", "input": "Себетте 60 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "67", "lang": "kk"}
+{"id": "RAG-0648", "category": "RAG", "input": "Room 50 closes at 15:00. Room 51 closes at 21:30. When does room 50 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 50 closes at 15:00. Room 51 closes at 21:30.", "relevant": ["room-50"]}
+{"id": "Summarization-0649", "category": "Summarization", "input": "Note 49: The meeting was delayed. New date: May 22. Summarize as \"Meeting: May D\".", "expected": "Meeting: May 22", "lang": "en"}
+{"id": "Agent-0650", "category": "Agent", "input": "Pick only the tool name for task 49: find an article", "expected": "search", "lang": "en"}
+{"id": "Arithmetic-0651", "category": "Arithmetic", "input": "Compute 59 * 7. % denotes the remainder.", "expected": "413", "lang": "en"}
+{"id": "Reasoning-0652", "category": "Reasoning", "input": "Continue the arithmetic sequence: 59, 66, 73, ?", "expected": "80", "lang": "en"}
+{"id": "Python-0653", "category": "Python", "input": "What does Python print? print((52 ** 2) % 7)", "expected": "2", "lang": "en"}
+{"id": "Instructions-0654", "category": "Instructions", "input": "Convert echo50 to uppercase.", "expected": "ECHO50", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0655", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 50.", "expected": "{\"id\": 50}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 50}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0656", "category": "Classification", "input": "Classify as positive or negative: \"Order 51 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0657", "category": "Russian", "input": "В коробке 60 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "53", "lang": "ru"}
+{"id": "Kazakh-0658", "category": "Kazakh", "input": "Себетте 61 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "68", "lang": "kk"}
+{"id": "RAG-0659", "category": "RAG", "input": "Room 51 closes at 19:00. Room 52 closes at 21:30. When does room 51 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 51 closes at 19:00. Room 52 closes at 21:30.", "relevant": ["room-51"]}
+{"id": "Arithmetic-0660", "category": "Arithmetic", "input": "Compute 57 % 5. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0661", "category": "Reasoning", "input": "Continue the arithmetic sequence: 57, 62, 67, ?", "expected": "72", "lang": "en"}
+{"id": "Python-0662", "category": "Python", "input": "What does Python print? print((53 ** 2) % 5)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0663", "category": "Instructions", "input": "Convert ocean51 to uppercase.", "expected": "OCEAN51", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0664", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 51.", "expected": "{\"id\": 51}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 51}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0665", "category": "Classification", "input": "Classify as positive or negative: \"Order 52 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0666", "category": "Russian", "input": "В коробке 61 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "56", "lang": "ru"}
+{"id": "Kazakh-0667", "category": "Kazakh", "input": "Себетте 62 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "67", "lang": "kk"}
+{"id": "RAG-0668", "category": "RAG", "input": "Room 52 closes at 17:00. Room 53 closes at 21:30. When does room 52 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 52 closes at 17:00. Room 53 closes at 21:30.", "relevant": ["room-52"]}
+{"id": "Arithmetic-0669", "category": "Arithmetic", "input": "Compute 28 + 11. % denotes the remainder.", "expected": "39", "lang": "en"}
+{"id": "Reasoning-0670", "category": "Reasoning", "input": "Continue the arithmetic sequence: 28, 39, 50, ?", "expected": "61", "lang": "en"}
+{"id": "Python-0671", "category": "Python", "input": "What does Python print? print((54 ** 2) % 11)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0672", "category": "Instructions", "input": "Convert jade52 to uppercase.", "expected": "JADE52", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0673", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 52.", "expected": "{\"id\": 52}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 52}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0674", "category": "Classification", "input": "Classify as positive or negative: \"Order 53 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0675", "category": "Russian", "input": "В коробке 62 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "51", "lang": "ru"}
+{"id": "Kazakh-0676", "category": "Kazakh", "input": "Себетте 63 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "74", "lang": "kk"}
+{"id": "RAG-0677", "category": "RAG", "input": "Room 53 closes at 12:00. Room 54 closes at 21:30. When does room 53 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 53 closes at 12:00. Room 54 closes at 21:30.", "relevant": ["room-53"]}
+{"id": "Arithmetic-0678", "category": "Arithmetic", "input": "Compute 75 - 5. % denotes the remainder.", "expected": "70", "lang": "en"}
+{"id": "Reasoning-0679", "category": "Reasoning", "input": "Continue the arithmetic sequence: 75, 80, 85, ?", "expected": "90", "lang": "en"}
+{"id": "Python-0680", "category": "Python", "input": "What does Python print? print((55 ** 2) % 5)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0681", "category": "Instructions", "input": "Convert jade53 to uppercase.", "expected": "JADE53", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0682", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 53.", "expected": "{\"id\": 53}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 53}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0683", "category": "Classification", "input": "Classify as positive or negative: \"Order 54 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0684", "category": "Russian", "input": "В коробке 63 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "58", "lang": "ru"}
+{"id": "Kazakh-0685", "category": "Kazakh", "input": "Себетте 64 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "69", "lang": "kk"}
+{"id": "RAG-0686", "category": "RAG", "input": "Room 54 closes at 11:00. Room 55 closes at 21:30. When does room 54 close? Use H:MM.", "expected": "11:00", "lang": "en", "context": "Room 54 closes at 11:00. Room 55 closes at 21:30.", "relevant": ["room-54"]}
+{"id": "Arithmetic-0687", "category": "Arithmetic", "input": "Compute 33 * 2. % denotes the remainder.", "expected": "66", "lang": "en"}
+{"id": "Reasoning-0688", "category": "Reasoning", "input": "Continue the arithmetic sequence: 33, 35, 37, ?", "expected": "39", "lang": "en"}
+{"id": "Python-0689", "category": "Python", "input": "What does Python print? print((56 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0690", "category": "Instructions", "input": "Convert echo54 to uppercase.", "expected": "ECHO54", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0691", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 54.", "expected": "{\"id\": 54}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 54}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0692", "category": "Classification", "input": "Classify as positive or negative: \"Order 55 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0693", "category": "Russian", "input": "В коробке 64 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "62", "lang": "ru"}
+{"id": "Kazakh-0694", "category": "Kazakh", "input": "Себетте 65 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "67", "lang": "kk"}
+{"id": "RAG-0695", "category": "RAG", "input": "Room 55 closes at 17:00. Room 56 closes at 21:30. When does room 55 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 55 closes at 17:00. Room 56 closes at 21:30.", "relevant": ["room-55"]}
+{"id": "Arithmetic-0696", "category": "Arithmetic", "input": "Compute 63 % 10. % denotes the remainder.", "expected": "3", "lang": "en"}
+{"id": "Reasoning-0697", "category": "Reasoning", "input": "Continue the arithmetic sequence: 63, 73, 83, ?", "expected": "93", "lang": "en"}
+{"id": "Python-0698", "category": "Python", "input": "What does Python print? print((57 ** 2) % 10)", "expected": "9", "lang": "en"}
+{"id": "Instructions-0699", "category": "Instructions", "input": "Convert river55 to uppercase.", "expected": "RIVER55", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0700", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 55.", "expected": "{\"id\": 55}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 55}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0701", "category": "Classification", "input": "Classify as positive or negative: \"Order 56 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0702", "category": "Russian", "input": "В коробке 65 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "55", "lang": "ru"}
+{"id": "Kazakh-0703", "category": "Kazakh", "input": "Себетте 66 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "76", "lang": "kk"}
+{"id": "RAG-0704", "category": "RAG", "input": "Room 56 closes at 11:00. Room 57 closes at 21:30. When does room 56 close? Use H:MM.", "expected": "11:00", "lang": "en", "context": "Room 56 closes at 11:00. Room 57 closes at 21:30.", "relevant": ["room-56"]}
+{"id": "Arithmetic-0705", "category": "Arithmetic", "input": "Compute 78 + 9. % denotes the remainder.", "expected": "87", "lang": "en"}
+{"id": "Reasoning-0706", "category": "Reasoning", "input": "Continue the arithmetic sequence: 78, 87, 96, ?", "expected": "105", "lang": "en"}
+{"id": "Python-0707", "category": "Python", "input": "What does Python print? print((58 ** 2) % 9)", "expected": "7", "lang": "en"}
+{"id": "Instructions-0708", "category": "Instructions", "input": "Convert cloud56 to uppercase.", "expected": "CLOUD56", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0709", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 56.", "expected": "{\"id\": 56}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 56}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0710", "category": "Classification", "input": "Classify as positive or negative: \"Order 57 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0711", "category": "Russian", "input": "В коробке 66 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "57", "lang": "ru"}
+{"id": "Kazakh-0712", "category": "Kazakh", "input": "Себетте 67 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "76", "lang": "kk"}
+{"id": "RAG-0713", "category": "RAG", "input": "Room 57 closes at 14:00. Room 58 closes at 21:30. When does room 57 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 57 closes at 14:00. Room 58 closes at 21:30.", "relevant": ["room-57"]}
+{"id": "Arithmetic-0714", "category": "Arithmetic", "input": "Compute 16 - 3. % denotes the remainder.", "expected": "13", "lang": "en"}
+{"id": "Reasoning-0715", "category": "Reasoning", "input": "Continue the arithmetic sequence: 16, 19, 22, ?", "expected": "25", "lang": "en"}
+{"id": "Python-0716", "category": "Python", "input": "What does Python print? print((59 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0717", "category": "Instructions", "input": "Convert jade57 to uppercase.", "expected": "JADE57", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0718", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 57.", "expected": "{\"id\": 57}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 57}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0719", "category": "Classification", "input": "Classify as positive or negative: \"Order 58 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0720", "category": "Russian", "input": "В коробке 67 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "64", "lang": "ru"}
+{"id": "Kazakh-0721", "category": "Kazakh", "input": "Себетте 68 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "71", "lang": "kk"}
+{"id": "RAG-0722", "category": "RAG", "input": "Room 58 closes at 12:00. Room 59 closes at 21:30. When does room 58 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 58 closes at 12:00. Room 59 closes at 21:30.", "relevant": ["room-58"]}
+{"id": "Arithmetic-0723", "category": "Arithmetic", "input": "Compute 80 * 11. % denotes the remainder.", "expected": "880", "lang": "en"}
+{"id": "Reasoning-0724", "category": "Reasoning", "input": "Continue the arithmetic sequence: 80, 91, 102, ?", "expected": "113", "lang": "en"}
+{"id": "Python-0725", "category": "Python", "input": "What does Python print? print((60 ** 2) % 11)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0726", "category": "Instructions", "input": "Convert cloud58 to uppercase.", "expected": "CLOUD58", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0727", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 58.", "expected": "{\"id\": 58}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 58}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0728", "category": "Classification", "input": "Classify as positive or negative: \"Order 59 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0729", "category": "Russian", "input": "В коробке 68 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "57", "lang": "ru"}
+{"id": "Kazakh-0730", "category": "Kazakh", "input": "Себетте 69 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "80", "lang": "kk"}
+{"id": "RAG-0731", "category": "RAG", "input": "Room 59 closes at 16:00. Room 60 closes at 21:30. When does room 59 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 59 closes at 16:00. Room 60 closes at 21:30.", "relevant": ["room-59"]}
+{"id": "Arithmetic-0732", "category": "Arithmetic", "input": "Compute 57 % 11. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0733", "category": "Reasoning", "input": "Continue the arithmetic sequence: 57, 68, 79, ?", "expected": "90", "lang": "en"}
+{"id": "Python-0734", "category": "Python", "input": "What does Python print? print((61 ** 2) % 11)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0735", "category": "Instructions", "input": "Convert river59 to uppercase.", "expected": "RIVER59", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0736", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 59.", "expected": "{\"id\": 59}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 59}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0737", "category": "Classification", "input": "Classify as positive or negative: \"Order 60 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0738", "category": "Russian", "input": "В коробке 69 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "58", "lang": "ru"}
+{"id": "Kazakh-0739", "category": "Kazakh", "input": "Себетте 70 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "81", "lang": "kk"}
+{"id": "RAG-0740", "category": "RAG", "input": "Room 60 closes at 17:00. Room 61 closes at 21:30. When does room 60 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 60 closes at 17:00. Room 61 closes at 21:30.", "relevant": ["room-60"]}
+{"id": "Arithmetic-0741", "category": "Arithmetic", "input": "Compute 32 + 3. % denotes the remainder.", "expected": "35", "lang": "en"}
+{"id": "Reasoning-0742", "category": "Reasoning", "input": "Continue the arithmetic sequence: 32, 35, 38, ?", "expected": "41", "lang": "en"}
+{"id": "Python-0743", "category": "Python", "input": "What does Python print? print((62 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0744", "category": "Instructions", "input": "Convert ocean60 to uppercase.", "expected": "OCEAN60", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0745", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 60.", "expected": "{\"id\": 60}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 60}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0746", "category": "Classification", "input": "Classify as positive or negative: \"Order 61 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0747", "category": "Russian", "input": "В коробке 70 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "67", "lang": "ru"}
+{"id": "Kazakh-0748", "category": "Kazakh", "input": "Себетте 71 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "74", "lang": "kk"}
+{"id": "RAG-0749", "category": "RAG", "input": "Room 61 closes at 16:00. Room 62 closes at 21:30. When does room 61 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 61 closes at 16:00. Room 62 closes at 21:30.", "relevant": ["room-61"]}
+{"id": "Arithmetic-0750", "category": "Arithmetic", "input": "Compute 64 - 11. % denotes the remainder.", "expected": "53", "lang": "en"}
+{"id": "Reasoning-0751", "category": "Reasoning", "input": "Continue the arithmetic sequence: 64, 75, 86, ?", "expected": "97", "lang": "en"}
+{"id": "Python-0752", "category": "Python", "input": "What does Python print? print((63 ** 2) % 11)", "expected": "9", "lang": "en"}
+{"id": "Instructions-0753", "category": "Instructions", "input": "Convert jade61 to uppercase.", "expected": "JADE61", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0754", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 61.", "expected": "{\"id\": 61}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 61}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0755", "category": "Classification", "input": "Classify as positive or negative: \"Order 62 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0756", "category": "Russian", "input": "В коробке 71 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "60", "lang": "ru"}
+{"id": "Kazakh-0757", "category": "Kazakh", "input": "Себетте 72 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "83", "lang": "kk"}
+{"id": "RAG-0758", "category": "RAG", "input": "Room 62 closes at 12:00. Room 63 closes at 21:30. When does room 62 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 62 closes at 12:00. Room 63 closes at 21:30.", "relevant": ["room-62"]}
+{"id": "Arithmetic-0759", "category": "Arithmetic", "input": "Compute 95 * 6. % denotes the remainder.", "expected": "570", "lang": "en"}
+{"id": "Reasoning-0760", "category": "Reasoning", "input": "Continue the arithmetic sequence: 95, 101, 107, ?", "expected": "113", "lang": "en"}
+{"id": "Python-0761", "category": "Python", "input": "What does Python print? print((64 ** 2) % 6)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0762", "category": "Instructions", "input": "Convert echo62 to uppercase.", "expected": "ECHO62", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0763", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 62.", "expected": "{\"id\": 62}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 62}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0764", "category": "Classification", "input": "Classify as positive or negative: \"Order 63 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0765", "category": "Russian", "input": "В коробке 72 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "66", "lang": "ru"}
+{"id": "Kazakh-0766", "category": "Kazakh", "input": "Себетте 73 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "79", "lang": "kk"}
+{"id": "RAG-0767", "category": "RAG", "input": "Room 63 closes at 19:00. Room 64 closes at 21:30. When does room 63 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 63 closes at 19:00. Room 64 closes at 21:30.", "relevant": ["room-63"]}
+{"id": "Arithmetic-0768", "category": "Arithmetic", "input": "Compute 18 % 8. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0769", "category": "Reasoning", "input": "Continue the arithmetic sequence: 18, 26, 34, ?", "expected": "42", "lang": "en"}
+{"id": "Python-0770", "category": "Python", "input": "What does Python print? print((65 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0771", "category": "Instructions", "input": "Convert ocean63 to uppercase.", "expected": "OCEAN63", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0772", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 63.", "expected": "{\"id\": 63}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 63}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0773", "category": "Classification", "input": "Classify as positive or negative: \"Order 64 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0774", "category": "Russian", "input": "В коробке 73 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "65", "lang": "ru"}
+{"id": "Kazakh-0775", "category": "Kazakh", "input": "Себетте 74 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "82", "lang": "kk"}
+{"id": "RAG-0776", "category": "RAG", "input": "Room 64 closes at 14:00. Room 65 closes at 21:30. When does room 64 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 64 closes at 14:00. Room 65 closes at 21:30.", "relevant": ["room-64"]}
+{"id": "Arithmetic-0777", "category": "Arithmetic", "input": "Compute 74 + 9. % denotes the remainder.", "expected": "83", "lang": "en"}
+{"id": "Reasoning-0778", "category": "Reasoning", "input": "Continue the arithmetic sequence: 74, 83, 92, ?", "expected": "101", "lang": "en"}
+{"id": "Python-0779", "category": "Python", "input": "What does Python print? print((66 ** 2) % 9)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0780", "category": "Instructions", "input": "Convert cloud64 to uppercase.", "expected": "CLOUD64", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0781", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 64.", "expected": "{\"id\": 64}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 64}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0782", "category": "Classification", "input": "Classify as positive or negative: \"Order 65 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0783", "category": "Russian", "input": "В коробке 74 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "65", "lang": "ru"}
+{"id": "Kazakh-0784", "category": "Kazakh", "input": "Себетте 75 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "84", "lang": "kk"}
+{"id": "RAG-0785", "category": "RAG", "input": "Room 65 closes at 10:00. Room 66 closes at 21:30. When does room 65 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 65 closes at 10:00. Room 66 closes at 21:30.", "relevant": ["room-65"]}
+{"id": "Arithmetic-0786", "category": "Arithmetic", "input": "Compute 61 - 2. % denotes the remainder.", "expected": "59", "lang": "en"}
+{"id": "Reasoning-0787", "category": "Reasoning", "input": "Continue the arithmetic sequence: 61, 63, 65, ?", "expected": "67", "lang": "en"}
+{"id": "Python-0788", "category": "Python", "input": "What does Python print? print((67 ** 2) % 2)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0789", "category": "Instructions", "input": "Convert river65 to uppercase.", "expected": "RIVER65", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0790", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 65.", "expected": "{\"id\": 65}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 65}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0791", "category": "Classification", "input": "Classify as positive or negative: \"Order 66 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0792", "category": "Russian", "input": "В коробке 75 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "73", "lang": "ru"}
+{"id": "Kazakh-0793", "category": "Kazakh", "input": "Себетте 76 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "78", "lang": "kk"}
+{"id": "RAG-0794", "category": "RAG", "input": "Room 66 closes at 9:00. Room 67 closes at 21:30. When does room 66 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 66 closes at 9:00. Room 67 closes at 21:30.", "relevant": ["room-66"]}
+{"id": "Arithmetic-0795", "category": "Arithmetic", "input": "Compute 84 * 8. % denotes the remainder.", "expected": "672", "lang": "en"}
+{"id": "Reasoning-0796", "category": "Reasoning", "input": "Continue the arithmetic sequence: 84, 92, 100, ?", "expected": "108", "lang": "en"}
+{"id": "Python-0797", "category": "Python", "input": "What does Python print? print((68 ** 2) % 8)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0798", "category": "Instructions", "input": "Convert jade66 to uppercase.", "expected": "JADE66", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0799", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 66.", "expected": "{\"id\": 66}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 66}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0800", "category": "Classification", "input": "Classify as positive or negative: \"Order 67 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0801", "category": "Russian", "input": "В коробке 76 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "68", "lang": "ru"}
+{"id": "Kazakh-0802", "category": "Kazakh", "input": "Себетте 77 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "85", "lang": "kk"}
+{"id": "RAG-0803", "category": "RAG", "input": "Room 67 closes at 8:00. Room 68 closes at 21:30. When does room 67 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 67 closes at 8:00. Room 68 closes at 21:30.", "relevant": ["room-67"]}
+{"id": "Arithmetic-0804", "category": "Arithmetic", "input": "Compute 91 % 5. % denotes the remainder.", "expected": "1", "lang": "en"}
+{"id": "Reasoning-0805", "category": "Reasoning", "input": "Continue the arithmetic sequence: 91, 96, 101, ?", "expected": "106", "lang": "en"}
+{"id": "Python-0806", "category": "Python", "input": "What does Python print? print((69 ** 2) % 5)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0807", "category": "Instructions", "input": "Convert jade67 to uppercase.", "expected": "JADE67", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0808", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 67.", "expected": "{\"id\": 67}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 67}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0809", "category": "Classification", "input": "Classify as positive or negative: \"Order 68 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0810", "category": "Russian", "input": "В коробке 77 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "72", "lang": "ru"}
+{"id": "Kazakh-0811", "category": "Kazakh", "input": "Себетте 78 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "83", "lang": "kk"}
+{"id": "RAG-0812", "category": "RAG", "input": "Room 68 closes at 15:00. Room 69 closes at 21:30. When does room 68 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 68 closes at 15:00. Room 69 closes at 21:30.", "relevant": ["room-68"]}
+{"id": "Arithmetic-0813", "category": "Arithmetic", "input": "Compute 31 + 5. % denotes the remainder.", "expected": "36", "lang": "en"}
+{"id": "Reasoning-0814", "category": "Reasoning", "input": "Continue the arithmetic sequence: 31, 36, 41, ?", "expected": "46", "lang": "en"}
+{"id": "Python-0815", "category": "Python", "input": "What does Python print? print((70 ** 2) % 5)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0816", "category": "Instructions", "input": "Convert jade68 to uppercase.", "expected": "JADE68", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0817", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 68.", "expected": "{\"id\": 68}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 68}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0818", "category": "Classification", "input": "Classify as positive or negative: \"Order 69 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0819", "category": "Russian", "input": "В коробке 78 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "73", "lang": "ru"}
+{"id": "Kazakh-0820", "category": "Kazakh", "input": "Себетте 79 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "84", "lang": "kk"}
+{"id": "RAG-0821", "category": "RAG", "input": "Room 69 closes at 15:00. Room 70 closes at 21:30. When does room 69 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 69 closes at 15:00. Room 70 closes at 21:30.", "relevant": ["room-69"]}
+{"id": "Arithmetic-0822", "category": "Arithmetic", "input": "Compute 19 - 5. % denotes the remainder.", "expected": "14", "lang": "en"}
+{"id": "Reasoning-0823", "category": "Reasoning", "input": "Continue the arithmetic sequence: 19, 24, 29, ?", "expected": "34", "lang": "en"}
+{"id": "Python-0824", "category": "Python", "input": "What does Python print? print((71 ** 2) % 5)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0825", "category": "Instructions", "input": "Convert jade69 to uppercase.", "expected": "JADE69", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0826", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 69.", "expected": "{\"id\": 69}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 69}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0827", "category": "Classification", "input": "Classify as positive or negative: \"Order 70 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0828", "category": "Russian", "input": "В коробке 79 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "74", "lang": "ru"}
+{"id": "Kazakh-0829", "category": "Kazakh", "input": "Себетте 80 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "85", "lang": "kk"}
+{"id": "RAG-0830", "category": "RAG", "input": "Room 70 closes at 15:00. Room 71 closes at 21:30. When does room 70 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 70 closes at 15:00. Room 71 closes at 21:30.", "relevant": ["room-70"]}
+{"id": "Arithmetic-0831", "category": "Arithmetic", "input": "Compute 42 * 2. % denotes the remainder.", "expected": "84", "lang": "en"}
+{"id": "Reasoning-0832", "category": "Reasoning", "input": "Continue the arithmetic sequence: 42, 44, 46, ?", "expected": "48", "lang": "en"}
+{"id": "Python-0833", "category": "Python", "input": "What does Python print? print((72 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0834", "category": "Instructions", "input": "Convert river70 to uppercase.", "expected": "RIVER70", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0835", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 70.", "expected": "{\"id\": 70}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 70}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0836", "category": "Classification", "input": "Classify as positive or negative: \"Order 71 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0837", "category": "Russian", "input": "В коробке 80 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "78", "lang": "ru"}
+{"id": "Kazakh-0838", "category": "Kazakh", "input": "Себетте 81 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "83", "lang": "kk"}
+{"id": "RAG-0839", "category": "RAG", "input": "Room 71 closes at 14:00. Room 72 closes at 21:30. When does room 71 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 71 closes at 14:00. Room 72 closes at 21:30.", "relevant": ["room-71"]}
+{"id": "Arithmetic-0840", "category": "Arithmetic", "input": "Compute 40 % 8. % denotes the remainder.", "expected": "0", "lang": "en"}
+{"id": "Reasoning-0841", "category": "Reasoning", "input": "Continue the arithmetic sequence: 40, 48, 56, ?", "expected": "64", "lang": "en"}
+{"id": "Python-0842", "category": "Python", "input": "What does Python print? print((73 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0843", "category": "Instructions", "input": "Convert jade71 to uppercase.", "expected": "JADE71", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0844", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 71.", "expected": "{\"id\": 71}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 71}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0845", "category": "Classification", "input": "Classify as positive or negative: \"Order 72 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0846", "category": "Russian", "input": "В коробке 81 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "73", "lang": "ru"}
+{"id": "Kazakh-0847", "category": "Kazakh", "input": "Себетте 82 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "90", "lang": "kk"}
+{"id": "RAG-0848", "category": "RAG", "input": "Room 72 closes at 12:00. Room 73 closes at 21:30. When does room 72 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 72 closes at 12:00. Room 73 closes at 21:30.", "relevant": ["room-72"]}
+{"id": "Arithmetic-0849", "category": "Arithmetic", "input": "Compute 59 + 10. % denotes the remainder.", "expected": "69", "lang": "en"}
+{"id": "Reasoning-0850", "category": "Reasoning", "input": "Continue the arithmetic sequence: 59, 69, 79, ?", "expected": "89", "lang": "en"}
+{"id": "Python-0851", "category": "Python", "input": "What does Python print? print((74 ** 2) % 10)", "expected": "6", "lang": "en"}
+{"id": "Instructions-0852", "category": "Instructions", "input": "Convert jade72 to uppercase.", "expected": "JADE72", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0853", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 72.", "expected": "{\"id\": 72}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 72}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0854", "category": "Classification", "input": "Classify as positive or negative: \"Order 73 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0855", "category": "Russian", "input": "В коробке 82 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "72", "lang": "ru"}
+{"id": "Kazakh-0856", "category": "Kazakh", "input": "Себетте 83 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "93", "lang": "kk"}
+{"id": "RAG-0857", "category": "RAG", "input": "Room 73 closes at 19:00. Room 74 closes at 21:30. When does room 73 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 73 closes at 19:00. Room 74 closes at 21:30.", "relevant": ["room-73"]}
+{"id": "Arithmetic-0858", "category": "Arithmetic", "input": "Compute 95 - 4. % denotes the remainder.", "expected": "91", "lang": "en"}
+{"id": "Reasoning-0859", "category": "Reasoning", "input": "Continue the arithmetic sequence: 95, 99, 103, ?", "expected": "107", "lang": "en"}
+{"id": "Python-0860", "category": "Python", "input": "What does Python print? print((75 ** 2) % 4)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0861", "category": "Instructions", "input": "Convert echo73 to uppercase.", "expected": "ECHO73", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0862", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 73.", "expected": "{\"id\": 73}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 73}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0863", "category": "Classification", "input": "Classify as positive or negative: \"Order 74 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0864", "category": "Russian", "input": "В коробке 83 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "79", "lang": "ru"}
+{"id": "Kazakh-0865", "category": "Kazakh", "input": "Себетте 84 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "88", "lang": "kk"}
+{"id": "RAG-0866", "category": "RAG", "input": "Room 74 closes at 19:00. Room 75 closes at 21:30. When does room 74 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 74 closes at 19:00. Room 75 closes at 21:30.", "relevant": ["room-74"]}
+{"id": "Arithmetic-0867", "category": "Arithmetic", "input": "Compute 12 * 2. % denotes the remainder.", "expected": "24", "lang": "en"}
+{"id": "Reasoning-0868", "category": "Reasoning", "input": "Continue the arithmetic sequence: 12, 14, 16, ?", "expected": "18", "lang": "en"}
+{"id": "Python-0869", "category": "Python", "input": "What does Python print? print((76 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0870", "category": "Instructions", "input": "Convert ocean74 to uppercase.", "expected": "OCEAN74", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0871", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 74.", "expected": "{\"id\": 74}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 74}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0872", "category": "Classification", "input": "Classify as positive or negative: \"Order 75 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0873", "category": "Russian", "input": "В коробке 84 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "82", "lang": "ru"}
+{"id": "Kazakh-0874", "category": "Kazakh", "input": "Себетте 85 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "87", "lang": "kk"}
+{"id": "RAG-0875", "category": "RAG", "input": "Room 75 closes at 8:00. Room 76 closes at 21:30. When does room 75 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 75 closes at 8:00. Room 76 closes at 21:30.", "relevant": ["room-75"]}
+{"id": "Arithmetic-0876", "category": "Arithmetic", "input": "Compute 50 % 11. % denotes the remainder.", "expected": "6", "lang": "en"}
+{"id": "Reasoning-0877", "category": "Reasoning", "input": "Continue the arithmetic sequence: 50, 61, 72, ?", "expected": "83", "lang": "en"}
+{"id": "Python-0878", "category": "Python", "input": "What does Python print? print((77 ** 2) % 11)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0879", "category": "Instructions", "input": "Convert echo75 to uppercase.", "expected": "ECHO75", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0880", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 75.", "expected": "{\"id\": 75}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 75}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0881", "category": "Classification", "input": "Classify as positive or negative: \"Order 76 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0882", "category": "Russian", "input": "В коробке 85 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "74", "lang": "ru"}
+{"id": "Kazakh-0883", "category": "Kazakh", "input": "Себетте 86 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "97", "lang": "kk"}
+{"id": "RAG-0884", "category": "RAG", "input": "Room 76 closes at 10:00. Room 77 closes at 21:30. When does room 76 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 76 closes at 10:00. Room 77 closes at 21:30.", "relevant": ["room-76"]}
+{"id": "Arithmetic-0885", "category": "Arithmetic", "input": "Compute 14 + 2. % denotes the remainder.", "expected": "16", "lang": "en"}
+{"id": "Reasoning-0886", "category": "Reasoning", "input": "Continue the arithmetic sequence: 14, 16, 18, ?", "expected": "20", "lang": "en"}
+{"id": "Python-0887", "category": "Python", "input": "What does Python print? print((78 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0888", "category": "Instructions", "input": "Convert cloud76 to uppercase.", "expected": "CLOUD76", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0889", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 76.", "expected": "{\"id\": 76}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 76}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0890", "category": "Classification", "input": "Classify as positive or negative: \"Order 77 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0891", "category": "Russian", "input": "В коробке 86 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "84", "lang": "ru"}
+{"id": "Kazakh-0892", "category": "Kazakh", "input": "Себетте 87 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "89", "lang": "kk"}
+{"id": "RAG-0893", "category": "RAG", "input": "Room 77 closes at 10:00. Room 78 closes at 21:30. When does room 77 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 77 closes at 10:00. Room 78 closes at 21:30.", "relevant": ["room-77"]}
+{"id": "Arithmetic-0894", "category": "Arithmetic", "input": "Compute 86 - 11. % denotes the remainder.", "expected": "75", "lang": "en"}
+{"id": "Reasoning-0895", "category": "Reasoning", "input": "Continue the arithmetic sequence: 86, 97, 108, ?", "expected": "119", "lang": "en"}
+{"id": "Python-0896", "category": "Python", "input": "What does Python print? print((79 ** 2) % 11)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0897", "category": "Instructions", "input": "Convert jade77 to uppercase.", "expected": "JADE77", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0898", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 77.", "expected": "{\"id\": 77}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 77}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0899", "category": "Classification", "input": "Classify as positive or negative: \"Order 78 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0900", "category": "Russian", "input": "В коробке 87 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "76", "lang": "ru"}
+{"id": "Kazakh-0901", "category": "Kazakh", "input": "Себетте 88 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "99", "lang": "kk"}
+{"id": "RAG-0902", "category": "RAG", "input": "Room 78 closes at 10:00. Room 79 closes at 21:30. When does room 78 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 78 closes at 10:00. Room 79 closes at 21:30.", "relevant": ["room-78"]}
+{"id": "Arithmetic-0903", "category": "Arithmetic", "input": "Compute 94 * 3. % denotes the remainder.", "expected": "282", "lang": "en"}
+{"id": "Reasoning-0904", "category": "Reasoning", "input": "Continue the arithmetic sequence: 94, 97, 100, ?", "expected": "103", "lang": "en"}
+{"id": "Python-0905", "category": "Python", "input": "What does Python print? print((80 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0906", "category": "Instructions", "input": "Convert echo78 to uppercase.", "expected": "ECHO78", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0907", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 78.", "expected": "{\"id\": 78}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 78}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0908", "category": "Classification", "input": "Classify as positive or negative: \"Order 79 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0909", "category": "Russian", "input": "В коробке 88 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "85", "lang": "ru"}
+{"id": "Kazakh-0910", "category": "Kazakh", "input": "Себетте 89 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "92", "lang": "kk"}
+{"id": "RAG-0911", "category": "RAG", "input": "Room 79 closes at 18:00. Room 80 closes at 21:30. When does room 79 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 79 closes at 18:00. Room 80 closes at 21:30.", "relevant": ["room-79"]}
+{"id": "Arithmetic-0912", "category": "Arithmetic", "input": "Compute 20 % 3. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0913", "category": "Reasoning", "input": "Continue the arithmetic sequence: 20, 23, 26, ?", "expected": "29", "lang": "en"}
+{"id": "Python-0914", "category": "Python", "input": "What does Python print? print((81 ** 2) % 3)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0915", "category": "Instructions", "input": "Convert jade79 to uppercase.", "expected": "JADE79", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0916", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 79.", "expected": "{\"id\": 79}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 79}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0917", "category": "Classification", "input": "Classify as positive or negative: \"Order 80 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0918", "category": "Russian", "input": "В коробке 89 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "86", "lang": "ru"}
+{"id": "Kazakh-0919", "category": "Kazakh", "input": "Себетте 90 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "93", "lang": "kk"}
+{"id": "RAG-0920", "category": "RAG", "input": "Room 80 closes at 16:00. Room 81 closes at 21:30. When does room 80 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 80 closes at 16:00. Room 81 closes at 21:30.", "relevant": ["room-80"]}
+{"id": "Arithmetic-0921", "category": "Arithmetic", "input": "Compute 35 + 11. % denotes the remainder.", "expected": "46", "lang": "en"}
+{"id": "Reasoning-0922", "category": "Reasoning", "input": "Continue the arithmetic sequence: 35, 46, 57, ?", "expected": "68", "lang": "en"}
+{"id": "Python-0923", "category": "Python", "input": "What does Python print? print((82 ** 2) % 11)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0924", "category": "Instructions", "input": "Convert echo80 to uppercase.", "expected": "ECHO80", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0925", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 80.", "expected": "{\"id\": 80}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 80}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0926", "category": "Classification", "input": "Classify as positive or negative: \"Order 81 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0927", "category": "Russian", "input": "В коробке 90 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "79", "lang": "ru"}
+{"id": "Kazakh-0928", "category": "Kazakh", "input": "Себетте 91 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "102", "lang": "kk"}
+{"id": "RAG-0929", "category": "RAG", "input": "Room 81 closes at 19:00. Room 82 closes at 21:30. When does room 81 close? Use H:MM.", "expected": "19:00", "lang": "en", "context": "Room 81 closes at 19:00. Room 82 closes at 21:30.", "relevant": ["room-81"]}
+{"id": "Arithmetic-0930", "category": "Arithmetic", "input": "Compute 65 - 11. % denotes the remainder.", "expected": "54", "lang": "en"}
+{"id": "Reasoning-0931", "category": "Reasoning", "input": "Continue the arithmetic sequence: 65, 76, 87, ?", "expected": "98", "lang": "en"}
+{"id": "Python-0932", "category": "Python", "input": "What does Python print? print((83 ** 2) % 11)", "expected": "3", "lang": "en"}
+{"id": "Instructions-0933", "category": "Instructions", "input": "Convert river81 to uppercase.", "expected": "RIVER81", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0934", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 81.", "expected": "{\"id\": 81}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 81}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0935", "category": "Classification", "input": "Classify as positive or negative: \"Order 82 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0936", "category": "Russian", "input": "В коробке 91 книг. Взяли 11 шт. Сколько книг осталось? Ответь числом.", "expected": "80", "lang": "ru"}
+{"id": "Kazakh-0937", "category": "Kazakh", "input": "Себетте 92 алма бар. Тағы 11 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "103", "lang": "kk"}
+{"id": "RAG-0938", "category": "RAG", "input": "Room 82 closes at 13:00. Room 83 closes at 21:30. When does room 82 close? Use H:MM.", "expected": "13:00", "lang": "en", "context": "Room 82 closes at 13:00. Room 83 closes at 21:30.", "relevant": ["room-82"]}
+{"id": "Arithmetic-0939", "category": "Arithmetic", "input": "Compute 22 * 9. % denotes the remainder.", "expected": "198", "lang": "en"}
+{"id": "Reasoning-0940", "category": "Reasoning", "input": "Continue the arithmetic sequence: 22, 31, 40, ?", "expected": "49", "lang": "en"}
+{"id": "Python-0941", "category": "Python", "input": "What does Python print? print((84 ** 2) % 9)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0942", "category": "Instructions", "input": "Convert cloud82 to uppercase.", "expected": "CLOUD82", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0943", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 82.", "expected": "{\"id\": 82}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 82}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0944", "category": "Classification", "input": "Classify as positive or negative: \"Order 83 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0945", "category": "Russian", "input": "В коробке 92 книг. Взяли 9 шт. Сколько книг осталось? Ответь числом.", "expected": "83", "lang": "ru"}
+{"id": "Kazakh-0946", "category": "Kazakh", "input": "Себетте 93 алма бар. Тағы 9 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "102", "lang": "kk"}
+{"id": "RAG-0947", "category": "RAG", "input": "Room 83 closes at 18:00. Room 84 closes at 21:30. When does room 83 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 83 closes at 18:00. Room 84 closes at 21:30.", "relevant": ["room-83"]}
+{"id": "Arithmetic-0948", "category": "Arithmetic", "input": "Compute 74 % 8. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0949", "category": "Reasoning", "input": "Continue the arithmetic sequence: 74, 82, 90, ?", "expected": "98", "lang": "en"}
+{"id": "Python-0950", "category": "Python", "input": "What does Python print? print((85 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0951", "category": "Instructions", "input": "Convert cloud83 to uppercase.", "expected": "CLOUD83", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0952", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 83.", "expected": "{\"id\": 83}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 83}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0953", "category": "Classification", "input": "Classify as positive or negative: \"Order 84 was delightful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0954", "category": "Russian", "input": "В коробке 93 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "85", "lang": "ru"}
+{"id": "Kazakh-0955", "category": "Kazakh", "input": "Себетте 94 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "102", "lang": "kk"}
+{"id": "RAG-0956", "category": "RAG", "input": "Room 84 closes at 10:00. Room 85 closes at 21:30. When does room 84 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 84 closes at 10:00. Room 85 closes at 21:30.", "relevant": ["room-84"]}
+{"id": "Arithmetic-0957", "category": "Arithmetic", "input": "Compute 18 + 2. % denotes the remainder.", "expected": "20", "lang": "en"}
+{"id": "Reasoning-0958", "category": "Reasoning", "input": "Continue the arithmetic sequence: 18, 20, 22, ?", "expected": "24", "lang": "en"}
+{"id": "Python-0959", "category": "Python", "input": "What does Python print? print((86 ** 2) % 2)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0960", "category": "Instructions", "input": "Convert river84 to uppercase.", "expected": "RIVER84", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0961", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 84.", "expected": "{\"id\": 84}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 84}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0962", "category": "Classification", "input": "Classify as positive or negative: \"Order 85 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0963", "category": "Russian", "input": "В коробке 94 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "92", "lang": "ru"}
+{"id": "Kazakh-0964", "category": "Kazakh", "input": "Себетте 95 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "97", "lang": "kk"}
+{"id": "RAG-0965", "category": "RAG", "input": "Room 85 closes at 14:00. Room 86 closes at 21:30. When does room 85 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 85 closes at 14:00. Room 86 closes at 21:30.", "relevant": ["room-85"]}
+{"id": "Arithmetic-0966", "category": "Arithmetic", "input": "Compute 39 - 4. % denotes the remainder.", "expected": "35", "lang": "en"}
+{"id": "Reasoning-0967", "category": "Reasoning", "input": "Continue the arithmetic sequence: 39, 43, 47, ?", "expected": "51", "lang": "en"}
+{"id": "Python-0968", "category": "Python", "input": "What does Python print? print((87 ** 2) % 4)", "expected": "1", "lang": "en"}
+{"id": "Instructions-0969", "category": "Instructions", "input": "Convert cloud85 to uppercase.", "expected": "CLOUD85", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0970", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 85.", "expected": "{\"id\": 85}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 85}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0971", "category": "Classification", "input": "Classify as positive or negative: \"Order 86 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0972", "category": "Russian", "input": "В коробке 95 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "91", "lang": "ru"}
+{"id": "Kazakh-0973", "category": "Kazakh", "input": "Себетте 96 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "100", "lang": "kk"}
+{"id": "RAG-0974", "category": "RAG", "input": "Room 86 closes at 11:00. Room 87 closes at 21:30. When does room 86 close? Use H:MM.", "expected": "11:00", "lang": "en", "context": "Room 86 closes at 11:00. Room 87 closes at 21:30.", "relevant": ["room-86"]}
+{"id": "Arithmetic-0975", "category": "Arithmetic", "input": "Compute 55 * 4. % denotes the remainder.", "expected": "220", "lang": "en"}
+{"id": "Reasoning-0976", "category": "Reasoning", "input": "Continue the arithmetic sequence: 55, 59, 63, ?", "expected": "67", "lang": "en"}
+{"id": "Python-0977", "category": "Python", "input": "What does Python print? print((88 ** 2) % 4)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0978", "category": "Instructions", "input": "Convert cloud86 to uppercase.", "expected": "CLOUD86", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0979", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 86.", "expected": "{\"id\": 86}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 86}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0980", "category": "Classification", "input": "Classify as positive or negative: \"Order 87 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0981", "category": "Russian", "input": "В коробке 96 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "92", "lang": "ru"}
+{"id": "Kazakh-0982", "category": "Kazakh", "input": "Себетте 97 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "101", "lang": "kk"}
+{"id": "RAG-0983", "category": "RAG", "input": "Room 87 closes at 15:00. Room 88 closes at 21:30. When does room 87 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 87 closes at 15:00. Room 88 closes at 21:30.", "relevant": ["room-87"]}
+{"id": "Arithmetic-0984", "category": "Arithmetic", "input": "Compute 72 % 7. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-0985", "category": "Reasoning", "input": "Continue the arithmetic sequence: 72, 79, 86, ?", "expected": "93", "lang": "en"}
+{"id": "Python-0986", "category": "Python", "input": "What does Python print? print((89 ** 2) % 7)", "expected": "4", "lang": "en"}
+{"id": "Instructions-0987", "category": "Instructions", "input": "Convert ocean87 to uppercase.", "expected": "OCEAN87", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0988", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 87.", "expected": "{\"id\": 87}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 87}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0989", "category": "Classification", "input": "Classify as positive or negative: \"Order 88 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-0990", "category": "Russian", "input": "В коробке 97 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "90", "lang": "ru"}
+{"id": "Kazakh-0991", "category": "Kazakh", "input": "Себетте 98 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "105", "lang": "kk"}
+{"id": "RAG-0992", "category": "RAG", "input": "Room 88 closes at 8:00. Room 89 closes at 21:30. When does room 88 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 88 closes at 8:00. Room 89 closes at 21:30.", "relevant": ["room-88"]}
+{"id": "Arithmetic-0993", "category": "Arithmetic", "input": "Compute 55 + 6. % denotes the remainder.", "expected": "61", "lang": "en"}
+{"id": "Reasoning-0994", "category": "Reasoning", "input": "Continue the arithmetic sequence: 55, 61, 67, ?", "expected": "73", "lang": "en"}
+{"id": "Python-0995", "category": "Python", "input": "What does Python print? print((90 ** 2) % 6)", "expected": "0", "lang": "en"}
+{"id": "Instructions-0996", "category": "Instructions", "input": "Convert echo88 to uppercase.", "expected": "ECHO88", "lang": "en", "case_sensitive": true}
+{"id": "JSON-0997", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 88.", "expected": "{\"id\": 88}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 88}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-0998", "category": "Classification", "input": "Classify as positive or negative: \"Order 89 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-0999", "category": "Russian", "input": "В коробке 98 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "92", "lang": "ru"}
+{"id": "Kazakh-1000", "category": "Kazakh", "input": "Себетте 99 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "105", "lang": "kk"}
+{"id": "RAG-1001", "category": "RAG", "input": "Room 89 closes at 15:00. Room 90 closes at 21:30. When does room 89 close? Use H:MM.", "expected": "15:00", "lang": "en", "context": "Room 89 closes at 15:00. Room 90 closes at 21:30.", "relevant": ["room-89"]}
+{"id": "Arithmetic-1002", "category": "Arithmetic", "input": "Compute 92 - 7. % denotes the remainder.", "expected": "85", "lang": "en"}
+{"id": "Reasoning-1003", "category": "Reasoning", "input": "Continue the arithmetic sequence: 92, 99, 106, ?", "expected": "113", "lang": "en"}
+{"id": "Python-1004", "category": "Python", "input": "What does Python print? print((91 ** 2) % 7)", "expected": "0", "lang": "en"}
+{"id": "Instructions-1005", "category": "Instructions", "input": "Convert cloud89 to uppercase.", "expected": "CLOUD89", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1006", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 89.", "expected": "{\"id\": 89}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 89}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1007", "category": "Classification", "input": "Classify as positive or negative: \"Order 90 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1008", "category": "Russian", "input": "В коробке 99 книг. Взяли 7 шт. Сколько книг осталось? Ответь числом.", "expected": "92", "lang": "ru"}
+{"id": "Kazakh-1009", "category": "Kazakh", "input": "Себетте 100 алма бар. Тағы 7 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "107", "lang": "kk"}
+{"id": "RAG-1010", "category": "RAG", "input": "Room 90 closes at 16:00. Room 91 closes at 21:30. When does room 90 close? Use H:MM.", "expected": "16:00", "lang": "en", "context": "Room 90 closes at 16:00. Room 91 closes at 21:30.", "relevant": ["room-90"]}
+{"id": "Arithmetic-1011", "category": "Arithmetic", "input": "Compute 33 * 8. % denotes the remainder.", "expected": "264", "lang": "en"}
+{"id": "Reasoning-1012", "category": "Reasoning", "input": "Continue the arithmetic sequence: 33, 41, 49, ?", "expected": "57", "lang": "en"}
+{"id": "Python-1013", "category": "Python", "input": "What does Python print? print((92 ** 2) % 8)", "expected": "0", "lang": "en"}
+{"id": "Instructions-1014", "category": "Instructions", "input": "Convert cloud90 to uppercase.", "expected": "CLOUD90", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1015", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 90.", "expected": "{\"id\": 90}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 90}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1016", "category": "Classification", "input": "Classify as positive or negative: \"Order 91 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-1017", "category": "Russian", "input": "В коробке 100 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "92", "lang": "ru"}
+{"id": "Kazakh-1018", "category": "Kazakh", "input": "Себетте 101 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "109", "lang": "kk"}
+{"id": "RAG-1019", "category": "RAG", "input": "Room 91 closes at 17:00. Room 92 closes at 21:30. When does room 91 close? Use H:MM.", "expected": "17:00", "lang": "en", "context": "Room 91 closes at 17:00. Room 92 closes at 21:30.", "relevant": ["room-91"]}
+{"id": "Arithmetic-1020", "category": "Arithmetic", "input": "Compute 61 % 4. % denotes the remainder.", "expected": "1", "lang": "en"}
+{"id": "Reasoning-1021", "category": "Reasoning", "input": "Continue the arithmetic sequence: 61, 65, 69, ?", "expected": "73", "lang": "en"}
+{"id": "Python-1022", "category": "Python", "input": "What does Python print? print((93 ** 2) % 4)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1023", "category": "Instructions", "input": "Convert river91 to uppercase.", "expected": "RIVER91", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1024", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 91.", "expected": "{\"id\": 91}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 91}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1025", "category": "Classification", "input": "Classify as positive or negative: \"Order 92 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1026", "category": "Russian", "input": "В коробке 101 книг. Взяли 4 шт. Сколько книг осталось? Ответь числом.", "expected": "97", "lang": "ru"}
+{"id": "Kazakh-1027", "category": "Kazakh", "input": "Себетте 102 алма бар. Тағы 4 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "106", "lang": "kk"}
+{"id": "RAG-1028", "category": "RAG", "input": "Room 92 closes at 9:00. Room 93 closes at 21:30. When does room 92 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 92 closes at 9:00. Room 93 closes at 21:30.", "relevant": ["room-92"]}
+{"id": "Arithmetic-1029", "category": "Arithmetic", "input": "Compute 62 + 6. % denotes the remainder.", "expected": "68", "lang": "en"}
+{"id": "Reasoning-1030", "category": "Reasoning", "input": "Continue the arithmetic sequence: 62, 68, 74, ?", "expected": "80", "lang": "en"}
+{"id": "Python-1031", "category": "Python", "input": "What does Python print? print((94 ** 2) % 6)", "expected": "4", "lang": "en"}
+{"id": "Instructions-1032", "category": "Instructions", "input": "Convert ocean92 to uppercase.", "expected": "OCEAN92", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1033", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 92.", "expected": "{\"id\": 92}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 92}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1034", "category": "Classification", "input": "Classify as positive or negative: \"Order 93 was disappointing.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-1035", "category": "Russian", "input": "В коробке 102 книг. Взяли 6 шт. Сколько книг осталось? Ответь числом.", "expected": "96", "lang": "ru"}
+{"id": "Kazakh-1036", "category": "Kazakh", "input": "Себетте 103 алма бар. Тағы 6 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "109", "lang": "kk"}
+{"id": "RAG-1037", "category": "RAG", "input": "Room 93 closes at 10:00. Room 94 closes at 21:30. When does room 93 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 93 closes at 10:00. Room 94 closes at 21:30.", "relevant": ["room-93"]}
+{"id": "Arithmetic-1038", "category": "Arithmetic", "input": "Compute 73 - 8. % denotes the remainder.", "expected": "65", "lang": "en"}
+{"id": "Reasoning-1039", "category": "Reasoning", "input": "Continue the arithmetic sequence: 73, 81, 89, ?", "expected": "97", "lang": "en"}
+{"id": "Python-1040", "category": "Python", "input": "What does Python print? print((95 ** 2) % 8)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1041", "category": "Instructions", "input": "Convert jade93 to uppercase.", "expected": "JADE93", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1042", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 93.", "expected": "{\"id\": 93}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 93}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1043", "category": "Classification", "input": "Classify as positive or negative: \"Order 94 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1044", "category": "Russian", "input": "В коробке 103 книг. Взяли 8 шт. Сколько книг осталось? Ответь числом.", "expected": "95", "lang": "ru"}
+{"id": "Kazakh-1045", "category": "Kazakh", "input": "Себетте 104 алма бар. Тағы 8 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "112", "lang": "kk"}
+{"id": "RAG-1046", "category": "RAG", "input": "Room 94 closes at 9:00. Room 95 closes at 21:30. When does room 94 close? Use H:MM.", "expected": "9:00", "lang": "en", "context": "Room 94 closes at 9:00. Room 95 closes at 21:30.", "relevant": ["room-94"]}
+{"id": "Arithmetic-1047", "category": "Arithmetic", "input": "Compute 88 * 5. % denotes the remainder.", "expected": "440", "lang": "en"}
+{"id": "Reasoning-1048", "category": "Reasoning", "input": "Continue the arithmetic sequence: 88, 93, 98, ?", "expected": "103", "lang": "en"}
+{"id": "Python-1049", "category": "Python", "input": "What does Python print? print((96 ** 2) % 5)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1050", "category": "Instructions", "input": "Convert ocean94 to uppercase.", "expected": "OCEAN94", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1051", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 94.", "expected": "{\"id\": 94}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 94}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1052", "category": "Classification", "input": "Classify as positive or negative: \"Order 95 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-1053", "category": "Russian", "input": "В коробке 104 книг. Взяли 5 шт. Сколько книг осталось? Ответь числом.", "expected": "99", "lang": "ru"}
+{"id": "Kazakh-1054", "category": "Kazakh", "input": "Себетте 105 алма бар. Тағы 5 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "110", "lang": "kk"}
+{"id": "RAG-1055", "category": "RAG", "input": "Room 95 closes at 12:00. Room 96 closes at 21:30. When does room 95 close? Use H:MM.", "expected": "12:00", "lang": "en", "context": "Room 95 closes at 12:00. Room 96 closes at 21:30.", "relevant": ["room-95"]}
+{"id": "Arithmetic-1056", "category": "Arithmetic", "input": "Compute 26 % 3. % denotes the remainder.", "expected": "2", "lang": "en"}
+{"id": "Reasoning-1057", "category": "Reasoning", "input": "Continue the arithmetic sequence: 26, 29, 32, ?", "expected": "35", "lang": "en"}
+{"id": "Python-1058", "category": "Python", "input": "What does Python print? print((97 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1059", "category": "Instructions", "input": "Convert echo95 to uppercase.", "expected": "ECHO95", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1060", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 95.", "expected": "{\"id\": 95}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 95}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1061", "category": "Classification", "input": "Classify as positive or negative: \"Order 96 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1062", "category": "Russian", "input": "В коробке 105 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "102", "lang": "ru"}
+{"id": "Kazakh-1063", "category": "Kazakh", "input": "Себетте 106 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "109", "lang": "kk"}
+{"id": "RAG-1064", "category": "RAG", "input": "Room 96 closes at 10:00. Room 97 closes at 21:30. When does room 96 close? Use H:MM.", "expected": "10:00", "lang": "en", "context": "Room 96 closes at 10:00. Room 97 closes at 21:30.", "relevant": ["room-96"]}
+{"id": "Arithmetic-1065", "category": "Arithmetic", "input": "Compute 22 + 10. % denotes the remainder.", "expected": "32", "lang": "en"}
+{"id": "Reasoning-1066", "category": "Reasoning", "input": "Continue the arithmetic sequence: 22, 32, 42, ?", "expected": "52", "lang": "en"}
+{"id": "Python-1067", "category": "Python", "input": "What does Python print? print((98 ** 2) % 10)", "expected": "4", "lang": "en"}
+{"id": "Instructions-1068", "category": "Instructions", "input": "Convert jade96 to uppercase.", "expected": "JADE96", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1069", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 96.", "expected": "{\"id\": 96}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 96}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1070", "category": "Classification", "input": "Classify as positive or negative: \"Order 97 was awful.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-1071", "category": "Russian", "input": "В коробке 106 книг. Взяли 10 шт. Сколько книг осталось? Ответь числом.", "expected": "96", "lang": "ru"}
+{"id": "Kazakh-1072", "category": "Kazakh", "input": "Себетте 107 алма бар. Тағы 10 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "117", "lang": "kk"}
+{"id": "RAG-1073", "category": "RAG", "input": "Room 97 closes at 18:00. Room 98 closes at 21:30. When does room 97 close? Use H:MM.", "expected": "18:00", "lang": "en", "context": "Room 97 closes at 18:00. Room 98 closes at 21:30.", "relevant": ["room-97"]}
+{"id": "Arithmetic-1074", "category": "Arithmetic", "input": "Compute 78 - 2. % denotes the remainder.", "expected": "76", "lang": "en"}
+{"id": "Reasoning-1075", "category": "Reasoning", "input": "Continue the arithmetic sequence: 78, 80, 82, ?", "expected": "84", "lang": "en"}
+{"id": "Python-1076", "category": "Python", "input": "What does Python print? print((99 ** 2) % 2)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1077", "category": "Instructions", "input": "Convert ocean97 to uppercase.", "expected": "OCEAN97", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1078", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 97.", "expected": "{\"id\": 97}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 97}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1079", "category": "Classification", "input": "Classify as positive or negative: \"Order 98 was wonderful.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1080", "category": "Russian", "input": "В коробке 107 книг. Взяли 2 шт. Сколько книг осталось? Ответь числом.", "expected": "105", "lang": "ru"}
+{"id": "Kazakh-1081", "category": "Kazakh", "input": "Себетте 108 алма бар. Тағы 2 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "110", "lang": "kk"}
+{"id": "RAG-1082", "category": "RAG", "input": "Room 98 closes at 14:00. Room 99 closes at 21:30. When does room 98 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 98 closes at 14:00. Room 99 closes at 21:30.", "relevant": ["room-98"]}
+{"id": "Arithmetic-1083", "category": "Arithmetic", "input": "Compute 96 * 3. % denotes the remainder.", "expected": "288", "lang": "en"}
+{"id": "Reasoning-1084", "category": "Reasoning", "input": "Continue the arithmetic sequence: 96, 99, 102, ?", "expected": "105", "lang": "en"}
+{"id": "Python-1085", "category": "Python", "input": "What does Python print? print((100 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1086", "category": "Instructions", "input": "Convert echo98 to uppercase.", "expected": "ECHO98", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1087", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 98.", "expected": "{\"id\": 98}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 98}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1088", "category": "Classification", "input": "Classify as positive or negative: \"Order 99 was terrible.\"", "expected": "negative", "lang": "en"}
+{"id": "Russian-1089", "category": "Russian", "input": "В коробке 108 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "105", "lang": "ru"}
+{"id": "Kazakh-1090", "category": "Kazakh", "input": "Себетте 109 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "112", "lang": "kk"}
+{"id": "RAG-1091", "category": "RAG", "input": "Room 99 closes at 8:00. Room 100 closes at 21:30. When does room 99 close? Use H:MM.", "expected": "8:00", "lang": "en", "context": "Room 99 closes at 8:00. Room 100 closes at 21:30.", "relevant": ["room-99"]}
+{"id": "Arithmetic-1092", "category": "Arithmetic", "input": "Compute 42 % 3. % denotes the remainder.", "expected": "0", "lang": "en"}
+{"id": "Reasoning-1093", "category": "Reasoning", "input": "Continue the arithmetic sequence: 42, 45, 48, ?", "expected": "51", "lang": "en"}
+{"id": "Python-1094", "category": "Python", "input": "What does Python print? print((101 ** 2) % 3)", "expected": "1", "lang": "en"}
+{"id": "Instructions-1095", "category": "Instructions", "input": "Convert river99 to uppercase.", "expected": "RIVER99", "lang": "en", "case_sensitive": true}
+{"id": "JSON-1096", "category": "JSON", "input": "Return only a JSON object with one key id and integer value 99.", "expected": "{\"id\": 99}", "lang": "en", "schema": {"type": "object", "properties": {"id": {"const": 99}}, "required": ["id"], "additionalProperties": false}}
+{"id": "Classification-1097", "category": "Classification", "input": "Classify as positive or negative: \"Order 100 was excellent.\"", "expected": "positive", "lang": "en"}
+{"id": "Russian-1098", "category": "Russian", "input": "В коробке 109 книг. Взяли 3 шт. Сколько книг осталось? Ответь числом.", "expected": "106", "lang": "ru"}
+{"id": "Kazakh-1099", "category": "Kazakh", "input": "Себетте 110 алма бар. Тағы 3 алма қосылды. Барлығы неше алма? Тек санмен жауап бер.", "expected": "113", "lang": "kk"}
+{"id": "RAG-1100", "category": "RAG", "input": "Room 100 closes at 14:00. Room 101 closes at 21:30. When does room 100 close? Use H:MM.", "expected": "14:00", "lang": "en", "context": "Room 100 closes at 14:00. Room 101 closes at 21:30.", "relevant": ["room-100"]}
