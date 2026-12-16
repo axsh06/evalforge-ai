@@ -1,0 +1,17 @@
+.env*
+!.env.example
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+node_modules
+.next
+out
+.DS_Store
+docs/*
+!docs/.gitkeep
+
+.coverage
+coverage.xml
+*.egg-info/
+.envrc

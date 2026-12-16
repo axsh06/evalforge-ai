@@ -1,0 +1,38 @@
+name: evalforge
+x-service: &service
+  build: .
+  environment:
+    DB_HOST: db
+    POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-eval-local}
+    REDIS_URL: redis://redis:6379/0
+    OLLAMA: http://host.docker.internal:11434
+    OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+  extra_hosts: ["host.docker.internal:host-gateway"]
+  depends_on:
+    db: {condition: service_healthy}
+    redis: {condition: service_started}
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-eval-local}
+    volumes: ["database:/var/lib/postgresql/data"]
+    ports: ["127.0.0.1:55445:5432"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","postgres"]
+      interval: 2s
+      retries: 30
+  redis:
+    image: redis:7-alpine
+    volumes: ["queue:/data"]
+  api:
+    <<: *service
+    ports: ["127.0.0.1:8250:8000"]
+  worker:
+    <<: *service
+    command: ["celery","-A","app.jobs:queue","worker","--concurrency=2","--loglevel=WARNING"]
+volumes:
+  database:
+  queue:

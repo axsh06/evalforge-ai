@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+httpx
+psycopg[binary]
+sqlalchemy
+alembic
+celery[redis]
+prometheus-client
+jsonschema
+pytest
+pytest-cov
+pyyaml
